@@ -281,7 +281,6 @@ Debugging and logging
 Pricing
 Module support
 Smart Placement
-Beta
 Source maps and stack traces
 Tutorials
 How to

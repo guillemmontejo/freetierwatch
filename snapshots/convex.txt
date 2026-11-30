@@ -44,7 +44,7 @@ Pricing
 npm
 3M weekly
 GitHub
-24,005 stars
+24,014 stars
 Log in
 Start building
 Choose Your Plan

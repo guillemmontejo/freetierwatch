@@ -66,7 +66,7 @@ Copy page
 View as Markdown
 Set up agent
 Last updated on
-Nov 24, 2026
+Nov 29, 2026
 Neon offers plans to support you at every stage, from your first prototype to production at scale.
 Start for free, then
 pay only for what you use
