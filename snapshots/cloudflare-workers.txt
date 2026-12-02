@@ -1156,13 +1156,14 @@ Migrate to Vitest plugin
 Migrate from Vitest 3 to Vitest 4
 Migrate from Miniflare 2 s test environments
 Migrate from unstable_dev
-Integration test harness
+Integration test server
 Overview
 Get started
-Configure the test harness
+Configure the test server
 Prepare test state
 Interact with Workers
 Integrations
+Migrate from createTestHarness()
 Miniflare
 Overview
 Get Started
@@ -1252,6 +1253,7 @@ Vite Environments
 Cloudflare Environments
 Non-JavaScript modules
 Programmatic configuration
+Add a Vite frontend to an existing Worker
 Languages
 Overview
 JavaScript

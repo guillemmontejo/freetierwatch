@@ -246,7 +246,7 @@ Unlimited
 Unlimited
 Unlimited
 Included MRUs
-A user is counted as retained when they return 24+ hours after signing up.
+A user counts as retained when they return at least 24 hours after signing up.
 50,000 per app
 50,000 MRUs
 included per app
@@ -647,9 +647,9 @@ You&#x27;ll be given a one-month grace period so your application can continue t
 Is there a free trial?
 All of our Pro tier features are available to try in the development instance of your application, allowing you to test the full functionality of Clerk without being constrained by a traditional trial period. All features are properly tagged in the Dashboard, so you&#x27;ll know if a specific feature requires an upgrade to use in production.
 Is Clerk pricing based on MAU or something else?
-Clerk pricing is based on Monthly Retained Users (MRU), not traditional MAU. A user only counts as retained if they return to your app at least 24 hours after signing up, so someone who signs up and never comes back does not count toward MRU billing. That means MRU is often lower than raw MAU, especially for apps with lots of one-time signups or trial users, making Clerk&#x27;s effective cost lower than a simple MAU-to-MAU comparison would suggest.
+Clerk pricing is based on Monthly Retained Users (MRU), not traditional MAU. A user counts as retained when they return at least 24 hours after signing up, so users who sign up and never return aren&#x27;t billed. That means MRU is often lower than raw MAU, especially for apps with lots of one-time signups or trial users, making Clerk&#x27;s effective cost lower than a simple MAU-to-MAU comparison would suggest.
 What is considered a monthly retained user?
-A monthly retained user is a user who visits your app in a given month at least one day after signing up. This is our First Day Free policy: a user&#x27;s first day never counts toward MRU billing, so signups who don&#x27;t come back aren&#x27;t billed as MRUs.
+A monthly retained user is a user who returns to your app in a given month at least 24 hours after signing up. This is our First Day Free policy: a user&#x27;s first 24 hours never count toward MRU billing, so users who sign up and never return aren&#x27;t billed.
 Does every workspace in my app count toward Organization billing?
 No. Only Clerk Organizations count, and only once they qualify as a monthly retained organization (MRO): an organization with at least two members, where at least one of those members is a monthly retained user that month. A workspace that exists only in your own database isn&#x27;t a Clerk Organization, so it&#x27;s never billed as one.
 You can use Clerk Organizations for every workspace, or keep your own workspace model and create Clerk Organizations only for customers that need enterprise SSO. In that setup, only those customers can count toward MROs, and your app keeps handling memberships, invitations, roles, and workspace UI for the rest.
@@ -667,7 +667,7 @@ self-serve SSO setup and requirements
 Is Clerk good for B2C apps?
 It depends on the type of B2C app. Clerk can be a strong fit for paid consumer apps, prosumer tools, marketplaces, communities, and subscription products where retained users are valuable and polished auth/user management matters. But if you&#x27;re building a free, ad-supported, or very low-ARPU consumer app, Clerk&#x27;s per-MRU model may feel expensive once you outgrow the free tier. In those cases, alternatives like Supabase Auth, which includes 100K MAU on Pro/Team, or Firebase Auth for basic email/social auth may be cheaper. The simple rule: Clerk is easiest to justify when retention maps to revenue; for massive free audiences, run the unit economics first.
 What happens to my Clerk bill if my app goes viral?
-Less than you might fear. Clerk bills on MRU, not raw signups or MAU, so a spike of users who sign up and never return after the first day does not count toward your MRU bill. If returning users push you past 50K MRUs, Clerk gives you a one-month grace period so your app keeps running while you upgrade. From there, you move to Pro ($20/mo billed annually, or $25/mo monthly) and pay published overage rates for MRUs above 50K, starting at $0.02/MRU/mo with volume discounts at higher tiers.
+Less than you might fear. Clerk bills on MRU, not raw signups or MAU, so a spike of sign-ups counts toward your MRU bill only for users who return at least 24 hours after signing up. If returning users push you past 50K MRUs, Clerk gives you a one-month grace period so your app keeps running while you upgrade. From there, you move to Pro ($20/mo billed annually, or $25/mo monthly) and pay published overage rates for MRUs above 50K, starting at $0.02/MRU/mo with volume discounts at higher tiers.
 Does Clerk offer migration assistance?
 Migration assistance is included with our enterprise plan. If you have questions about how to migrate your user data, consult
 our migration guide

@@ -42,9 +42,9 @@ Changelog
 Docs
 Pricing
 npm
-3M weekly
+3.1M weekly
 GitHub
-24,014 stars
+24,020 stars
 Log in
 Start building
 Choose Your Plan
@@ -416,7 +416,7 @@ Set up Convex in the current folder. Run the commands yourself, without asking t
 If `npm create convex` fails because it can&#x27;t reach the network, run it again outside the sandbox.
 After `npx convex ai-files install`, check that `convex/_generated/ai/guidelines.md` and `.agents/skills` exist. It exits with code 0 even when their downloads fail, so if either is missing, run it again outside the sandbox.
 Then install the Convex plugin for every coding agent on this machine, not just the one you are:
-- Claude Code (`claude` on PATH): `claude plugin marketplace add anthropics/claude-plugins-official`, then `claude plugin install convex@claude-plugins-official --scope user`
+- Claude Code (`claude` on PATH): `claude plugin marketplace add convex/convex-backend-skill`, then `claude plugin install convex@convex --scope user`
 - Codex (`codex` on PATH): `codex plugin marketplace add convex/convex-codex-plugin`, then `codex plugin add convex@convex-codex-plugin`
 Verify with `claude plugin list` or `codex plugin list | grep convex-codex-plugin`, then tell the user what was installed.
 Works great with any model, any agent, any editor

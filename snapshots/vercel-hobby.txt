@@ -2410,6 +2410,21 @@ api-drives-fs-read-enterprise
 60
 60
 owner
+Drive filesystem writes per minute for Hobby plan. A drive takes one write at a time.
+api-drives-fs-write-hobby
+60
+60
+owner
+Drive filesystem writes per minute for Pro plan. A drive takes one write at a time.
+api-drives-fs-write-pro
+300
+60
+owner
+Drive filesystem writes per minute for Enterprise plan. A drive takes one write at a time.
+api-drives-fs-write-enterprise
+600
+60
+owner
 Drive and drive snapshot deletions per second.
 api-drives-control-plane-delete
 20

@@ -62,10 +62,12 @@ AI
 Back
 Location Infrastructure for AI
 Build agents, apps, and vehicles that understand the physical world
+Mapbox Strata
+New
+An AI agent that performs geospatial analysis for your team
 Tools for Agents
 Bring location into your AI coding tools and applications
 Feedback Agent
-New
 Capture better real-time feedback from users
 MapGPT
 A location-intelligent AI assistant
@@ -213,10 +215,12 @@ AI
 Back
 Location Infrastructure for AI
 Build agents, apps, and vehicles that understand the physical world
+Mapbox Strata
+New
+An AI agent that performs geospatial analysis for your team
 Tools for Agents
 Bring location into your AI coding tools and applications
 Feedback Agent
-New
 Capture better real-time feedback from users
 MapGPT
 A location-intelligent AI assistant
@@ -1262,8 +1266,13 @@ Places
 NEW
 Geocoding
 Address Autofill
-Other
-Atlas
+AI
+Location infrastructure for AI
+Mapbox Strata
+NEW
+Tools for agents
+Feedback Agent
+MapGPT
 Navigation
 Navigation Overview
 Navigation SDK for Automotive
@@ -1279,6 +1288,8 @@ Data Overview
 Traffic Data
 Movement Data
 Boundaries
+Self-hosted
+Atlas
 solutions
 Automotive
 Business Intelligence

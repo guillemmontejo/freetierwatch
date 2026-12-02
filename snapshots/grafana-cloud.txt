@@ -76,6 +76,7 @@ Database Observability
 AI
 Grafana Assistant
 Investigations
+Watchers
 Agent Observability
 Testing
 Synthetics API Testing
@@ -354,7 +355,7 @@ What exactly is a Host Hour ?
 When does host hour pricing apply?
 How is this different from included telemetry pricing model?
 Frontend Observability
-Fully-managed real user monitoring (RUM) that provides immediate, clear, actionable insights into the end user experience of web applications.
+Fully-managed real user monitoring (RUM) and session replay that provide immediate, actionable insights into the end user experience of web applications.
 free
 Always free
 Always
@@ -363,6 +364,7 @@ No credit card required
 Start free
 Actually useful free tier with access to everything that Grafana Cloud has to offer.
 Limited to 50k sessions per month
+Limited to 10k replay sessions per month
 Community support
 pro
 Self-serve
@@ -370,11 +372,16 @@ Starts at
 $0.75
 / 1k sessions
 i
+Starts at
+$2
+per 1k replay sessions
+i
 Automatic volume discounts. Pricing at scale.
 View calculator
 Sign up
 Platform fee of $19 per month includes:
 50k sessions per month then pay as you go
+10k replay sessions per month then pay as you go
 8×5 email support
 enterprise
 Full service
@@ -386,8 +393,8 @@ Minimum commit of $25,000 per year.
 Premium support
 Deployment flexibility (Public Cloud, Federal Cloud, or Bring Your Own Cloud)
 FAQ
-How is this different from included telemetry pricing model?
 What is a session?
+Is session replay available without Frontend Observability?
 Do you provide discounts for higher usage volumes?
 Database Observability
 Gain deep visibility into database performance and query behavior out of the box, with correlation across your stack.
@@ -437,7 +444,7 @@ $0
 No credit card required
 Start free
 Actually useful free tier with access to everything that Grafana Cloud has to offer.
-Limited to 3 active AI users per month (40M tokens / user / mo) & 25M tokens per month for service account usage
+Limited to 3 active AI users per month (40M tokens / user / mo) & 25M tokens per month for system-initiated usage
 Community support
 pro
 Self-serve
@@ -452,7 +459,7 @@ Automatic volume discounts. Pricing at scale.
 View calculator
 Sign up
 Platform fee of $19 per month includes:
-3 active AI users per month (40M tokens / user / mo) & 25M tokens per month for service account usage, then pay as you go
+3 active AI users per month (40M tokens / user / mo) & 25M tokens per month for system-initiated usage, then pay as you go
 8×5 email support
 enterprise
 Full service
@@ -489,8 +496,6 @@ Starts at
 $2
 / 1M tokens (beyond included allowances)
 No separate subscription — pay only for the tokens investigations consume
-Automatic volume discounts. Pricing at scale.
-View calculator
 Start free
 Platform fee of $19 per month includes:
 25M tokens per month for system-initiated usage & 40M tokens per active AI user per month, then pay as you go
@@ -512,6 +517,40 @@ What is the system-initiated usage?
 How many tokens does an investigation use?
 What is a token?
 Do you provide discounts for higher usage volumes?
+Watchers
+Proactive agents that inspect your telemetry on a schedule, surface potential issues, and notify your contact points or launch an investigation when something needs attention.
+free
+Always free
+Always
+$0
+No credit card required
+Start free
+Actually useful free tier with access to everything that Grafana Cloud has to offer.
+Watcher runs and calibrations draw from the system-initiated token pool (25M tokens per month)
+Community support
+pro
+Self-serve
+Starts at
+$2
+/ 1M tokens
+Start free
+Platform fee of $19 per month includes:
+25M tokens per month for system-initiated usage, then pay as you go
+8×5 email support
+enterprise
+Full service
+Prices are
+Custom
+Scalable unit price based on annual commit
+Contact us
+Minimum commit of $25,000 per year.
+Premium support
+Deployment flexibility (Public Cloud, Federal Cloud, or Bring Your Own Cloud)
+FAQ
+What is a watcher?
+How are watchers billed?
+How many tokens does a watcher use?
+Do investigations started by a watcher consume tokens?
 Agent Observability
 Out-of-the-box observability for AI agents and LLM applications — trace every generation, evaluate output quality, and enforce guardrails in production.
 free
@@ -529,6 +568,7 @@ Self-serve
 Starts at
 $1.50
 / 1k generations
+i
 Starts at
 $2
 / 1M tokens (for Evals & Guards)
@@ -836,12 +876,12 @@ Observability Survey & Reports
 Company
 About Grafana Labs
 Careers
-Partnerships
-Newsroom
-Success Stories
 Contact Us
 Getting Help
-Professional Services
+Newsroom
+Partnerships
+Services
+Success Stories
 Hey AI
 Compare
 Arize vs. Grafana Cloud

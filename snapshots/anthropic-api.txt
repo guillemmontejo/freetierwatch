@@ -527,7 +527,6 @@ Data residency
 Fast mode pricing
 Fast mode
 provides up to 2.5x higher output tokens per second at premium pricing. It is available for Claude Fable 5.2, Claude Mythos 5.2, Claude Opus 5.5, and Claude Opus 5.
-It is also available for Claude Opus 4.8, where it is deprecated.
 Fast mode is in research preview for Claude Opus 5.
 Fast mode pricing applies across the full context window, including requests over 200k input tokens.
 Fast mode is available on the Claude API (first-party). For Claude Opus 5.5, it is also available on
@@ -561,7 +560,6 @@ Claude Opus 5.5
 $8 USD / MTok
 $40 USD / MTok
 Claude Opus 5
-/ Claude Opus 4.8
 $10 USD / MTok
 $50 USD / MTok
 Fast mode pricing stacks with other pricing modifiers:
@@ -1132,6 +1130,9 @@ also bills usage in Claude Consumption Units.
 For pricing of
 self-hosted Claude Managed Agents
 , contact your Anthropic account team.
+On Amazon Bedrock, AWS bills Claude Managed Agents usage, and the rates in this section don’t apply. See
+Cloud platform pricing
+.
 Tokens
 All tokens consumed by a Claude Managed Agents session are billed at the rates shown in
 Model pricing
@@ -1161,6 +1162,7 @@ Batch API discount
 Sessions are stateful and interactive. There is no batch mode.
 Cloud platform pricing
 Not available on partner-operated cloud platforms
+, except Amazon Bedrock. There, AWS bills sessions, and the Claude Managed Agents rates on this page don’t apply
 .
 Session runtime
 SKU
@@ -1281,9 +1283,18 @@ claude-mythos-preview
 Token counting
 and that model’s ID.
 Are there free tiers or trials?
-New users receive free credits to test the API.
-Email sales
-for information about extended trials for enterprise evaluation.
+The Claude API has no free tier or self-serve trial, and new accounts don’t include free credits. To get started, do one of the following:
+Buy credits on the
+Billing
+page (
+platform.claude.com/settings/billing
+) in the Claude Console. The minimum purchase is $5 USD.
+If you have a Claude Max, Ultra, or Team plan, claim the monthly API credits it includes. See
+API credits for Max, Ultra, and Team plans
+.
+If you’re evaluating the Claude API for enterprise use,
+contact sales
+about a trial.
 How do discounts stack?
 Batch API and prompt caching discounts can be combined. For example, using both features together provides significant cost savings compared to standard API calls. See
 prompt caching pricing
