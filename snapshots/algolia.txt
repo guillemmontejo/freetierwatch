@@ -245,9 +245,8 @@ Get started
 AI mode
 Filter by source
 How will Algolia improve our search experience and conversions?
-How do I integrate Algolia search into my app?
+How much does Algolia cost for my search volume?
 Can Algolia help shoppers find products faster and increase sales?
-Will Algolia scale with our traffic and data size?
 Suggestions
 Products & Resources
 See all results

@@ -149,6 +149,7 @@ Services
 Observe and improve
 Observability
 Agent Runs
+MCP Observability
 Vercel Toolbar
 Feature Flags
 Rolling Releases
@@ -207,6 +208,7 @@ Vercel Functions
 Connecting a project to a Git repository
 Reserved variables
 Rate limits
+Rate limit headers
 Rate limit examples
 Domain deletion
 Team deletion
@@ -501,6 +503,49 @@ team
 - Rate limit applies to the team.
 project
 - Rate limit applies to an individual project.
+Rate limit headers
+When the
+Vercel REST API
+checks a rate limit for your request, the response includes three headers. On HTTP
+429
+, the API also sends
+Retry-After
+. Check that a header is present before you read it.
+This table describes the headers for the limits in the rate limits table.
+Header
+Unit
+Example
+Description
+X-RateLimit-Limit
+Requests (integer)
+60
+Maximum number of requests you can make in the current window.
+X-RateLimit-Remaining
+Requests (integer)
+59
+Number of requests left in the current window after this request.
+X-RateLimit-Reset
+Unix timestamp in seconds (integer)
+1735689660
+Time when the rate limit window resets.
+Retry-After
+Seconds (integer)
+60
+Wait this many seconds before you retry the request. The API sends this header only on HTTP
+429
+responses.
+Dynamic quotas
+send the same header names.
+X-RateLimit-Limit
+is the current allowed rate per minute as a whole number, in the unit of that quota.
+X-RateLimit-Remaining
+is the remaining allowance as a whole number, in the same unit.
+X-RateLimit-Reset
+is the Unix timestamp in seconds when the allowance is full again. On HTTP
+429
+,
+Retry-After
+is the number of seconds until a request of the same size fits.
 Rate limit examples
 Below are six examples that provide further information on how rate limits work.
 Domain deletion

@@ -1,6 +1,6 @@
 Neon plans - Neon Docs
 Skip to main content
-Even senior Postgres developers still make these 5 mistakes
+Learn how to build your software factory on Neon
 Docs
 Get started
 Concepts
@@ -66,7 +66,7 @@ Copy page
 View as Markdown
 Set up agent
 Last updated on
-Nov 29, 2026
+Dec 1, 2026
 Neon offers plans to support you at every stage, from your first prototype to production at scale.
 Start for free, then
 pay only for what you use
@@ -136,8 +136,8 @@ $0.35/GB-month
 $0.35/GB-month
 Public network transfer
 5 GB per project included
-500 GB per project included, then $0.10/GB
-500 GB per project included, then $0.10/GB
+500 GB per project included, then $0.09/GB
+500 GB per project included, then $0.09/GB
 Monitoring
 1 day
 3 days
@@ -424,9 +424,9 @@ Allowances per plan:
 Free
 : 5 GB per project per month
 Launch
-: 500 GB per project per month, then $0.10/GB
+: 500 GB per project per month, then $0.09/GB
 Scale
-: 500 GB per project per month, then $0.10/GB
+: 500 GB per project per month, then $0.09/GB
 On all plans, the network transfer allowance is per project and shared across all products in that project, including Postgres,
 Object Storage
 , and
@@ -908,7 +908,7 @@ Autoscaling
 How are read replicas billed?
 Each read replica is its own compute and contributes to CU-hours.
 Do public network transfer limits reset each month?
-Yes. Free includes 5 GB per project per month. Launch and Scale include 500 GB per project per month, then $0.10/GB.
+Yes. Free includes 5 GB per project per month. Launch and Scale include 500 GB per project per month, then $0.09/GB.
 How is private network transfer billed?
 Only available on Scale: $0.01/GB, bidirectional, between Neon and private network services.
 What are the limits and quotas for the Free plan?

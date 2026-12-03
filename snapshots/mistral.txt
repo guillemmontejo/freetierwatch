@@ -151,6 +151,7 @@ Smiley Reaction
 Related Articles
 How do I contact support?
 How can I upgrade or cancel my subscription?
+How does Mistral mark AI-generated content?
 On this page
 Why you’re seeing 429 Too Many Requests
 How limits increase: plan and tiers

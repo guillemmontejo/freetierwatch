@@ -7,7 +7,7 @@ Railway plans and pricing are designed to give you maximum resources while only 
 Railway offers four plans in addition to a [Trial](/pricing/free-plan#trial):
 | | |
 | -------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Free** | For small apps that can sleep when idle, with $1 of free usage per month and no credit card. See [Free plan](/pricing/free-plan) |
+| **Free** | For small apps that can sleep when idle, with $5 of free usage per month and no credit card. See [Free plan](/pricing/free-plan) |
 | **Hobby** | For indie hackers and developers to build and deploy personal projects |
 | **Pro** | For professional developers and their teams shipping to production |
 | **Enterprise** | For teams building and deploying production applications with the need for enterprise features related to compliance, SLAs, and account management |

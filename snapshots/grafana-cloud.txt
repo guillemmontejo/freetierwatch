@@ -1,4 +1,3 @@
-Grafana Pricing | Free, Pro, Enterprise | Grafana Labs
 At AWS re:Invent?
 Visit us in Booth #1312
 Learn more
@@ -902,3 +901,4 @@ Terms of Service
 Privacy Policy
 Trademark Policy
 Copyright 2026 © Grafana Labs
+Grafana Pricing | Free, Pro, Enterprise | Grafana Labs

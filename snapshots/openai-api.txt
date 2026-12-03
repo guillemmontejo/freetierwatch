@@ -337,6 +337,7 @@ SPIFFE
 Idira
 IP egress ranges
 Operations
+Health alerts
 Rate limits
 Spend limits
 Admin APIs
@@ -875,6 +876,7 @@ SPIFFE
 Idira
 IP egress ranges
 Operations
+Health alerts
 Rate limits
 Spend limits
 Admin APIs
@@ -945,6 +947,9 @@ and
 share a limit of 300 requests per minute for each vector store. For larger ingests, prefer
 /vector_stores/{vector_store_id}/file_batches
 .
+To receive notifications about sustained utilization near a request or token limit, configure an
+approaching rate limit alert
+. These alerts monitor the enforced quota, including usage shared by multiple models.
 Usage tiers
 The three paid usage tiers are
 Build
@@ -1570,8 +1575,8 @@ return client.responses.create(**kwargs)
 response = response_with_backoff(
 model= gpt-6-luna ,
 input= Say hello in one sentence. ,
-reasoning={ effort : none },
-max_output_tokens=64,
+reasoning={ effort : low },
+max_output_tokens=2048,
 )
 print(response.output_text)
 1
@@ -2213,8 +2218,8 @@ return client.responses.create(**kwargs)
 response = response_with_backoff(
 model= gpt-6-luna ,
 input= Say hello in one sentence. ,
-reasoning={ effort : none },
-max_output_tokens=64,
+reasoning={ effort : low },
+max_output_tokens=2048,
 )
 print(response.output_text)
 1
@@ -2957,8 +2962,8 @@ return client.responses.create(**kwargs)
 response = response_with_backoff(
 model= gpt-6-luna ,
 input= Say hello in one sentence. ,
-reasoning={ effort : none },
-max_output_tokens=64,
+reasoning={ effort : low },
+max_output_tokens=2048,
 )
 print(response.output_text)
 1
