@@ -290,9 +290,9 @@ Deploy a static WordPress site
 Enable Web Analytics
 Enable Zaraz
 Install private packages
-Preview Local Projects with Cloudflare Tunnel
-Redirecting *.pages.dev to a Custom Domain
-Redirecting www to domain apex
+Preview local projects with Cloudflare Tunnel
+Redirect *.pages.dev to a custom domain
+Redirect www to domain apex
 Set build commands per branch
 Use Direct Upload with continuous integration
 Use Pages Functions for A/B testing

@@ -1287,7 +1287,7 @@ The Claude API has no free tier or self-serve trial, and new accounts don’t in
 Buy credits on the
 Billing
 page (
-platform.claude.com/settings/billing
+platform.claude.com/spending/billing
 ) in the Claude Console. The minimum purchase is $5 USD.
 If you have a Claude Max, Ultra, or Team plan, claim the monthly API credits it includes. See
 API credits for Max, Ultra, and Team plans
@@ -1303,7 +1303,7 @@ What payment methods are accepted?
 Major credit cards are accepted for standard accounts. To buy credits or manage your payment methods, go to the
 Billing
 page (
-platform.claude.com/settings/billing
+platform.claude.com/spending/billing
 ) in the Claude Console. Enterprise customers can arrange invoicing and other payment methods.
 For additional questions about pricing, contact
 support@anthropic.com

@@ -1,6 +1,6 @@
 Neon plans - Neon Docs
 Skip to main content
-Learn how to build your software factory on Neon
+Egress is now 10% cheaper, and every paid project still includes 500 GB a month
 Docs
 Get started
 Concepts
