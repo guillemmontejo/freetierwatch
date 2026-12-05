@@ -610,24 +610,9 @@ api-artifacts-free
 300
 60
 owner
-Requests per minute to fetch the microfrontends groups for a team.
-api-microfrontends-groups
-30
-60
-owner
-Requests per minute to fetch the microfrontends config for a team.
-api-microfrontends-config
-30
-60
-owner
 Requests per minute to fetch the deployment of the best default app.
 api-microfrontends-best-default-app-deployment
 30
-60
-owner
-Artifacts requests per minute (Paid).
-api-artifacts-paid
-30000
 60
 owner
 Remote Cache purge requests per minute.
@@ -670,18 +655,8 @@ api-projects-rolling-release
 100
 60
 owner
-Project domains get per minute.
-api-projects-domains-get
-500
-60
-user
 Get project domains count per minute.
 api-projects-domains-get-count
-100
-60
-user
-Project domains verification per minute.
-api-projects-domains-verify
 100
 60
 user
@@ -695,11 +670,6 @@ api-projects-branches-get-search
 500
 60
 user
-Project domain creation, update, or remove per minute.
-api-projects-domains-post
-100
-60
-owner
 Project protection bypass creation, update, or remove per minute.
 api-projects-protection-bypass-patch
 100
@@ -755,19 +725,9 @@ api-projects-environment-variable-batch-delete
 60
 60
 owner
-Project environment variable pulls per minute.
-api-environment-pull
-500
-60
-owner
 Custom deployment suffix changes per hour.
 api-custom-suffix
 5
-3600
-owner
-Deploy hook triggers per hour.
-api-deploy-hook-trigger
-60
 3600
 owner
 Deployments retrieval per minute.
@@ -975,145 +935,20 @@ api-domains-delete-dnssec
 30
 60
 owner
-Events retrieval per minute.
-api-events-get
-60
-60
-user
-Event types listing per minute.
-api-events-list-types
-60
-60
-user
-Events retrieval per minute.
-api-events-audit-log-post
-10
-60
-user
-Download Audit Log exports per minute.
-api-events-audit-log-get
-5
-60
-user
-Setup up Audit Log Stream per minute
-api-events-audit-log-stream
-10
-60
-user
-Check Audit Log Stream status per minute
-api-events-audit-log-stream-status
-30
-60
-user
-Plan retrieval per minute.
-api-plan-get
-120
-60
-owner
-Plan update per hour.
-api-plan-put
-60
-3600
-owner
 Requests to self-unblock per hour.
 api-plan-increase-block-threshold
 5
 3600
 owner
-Team deletion per hour.
-api-teams-delete
-20
-3600
-user
-Team retrieval per minute.
-api-teams-get
-600
-60
-user
-Team retrieval per minute.
-api-teams-get-available-roles
-600
-60
-user
-Team update per hour.
-api-teams-patch
-100
-3600
-user
 Requests per minute to patch the microfrontends groups for a team.
 api-teams-microfrontends-patch
 10
 60
 user
-Team SSO configuration per hour.
-api-teams-sso-configure
-100
-3600
-user
-Team creation per day (Free).
-api-teams-post-free
-5
-86400
-user
-Team creation per day (Paid).
-api-teams-post-paid
-25
-86400
-user
-Team slug creation per hour.
-api-teams-post-slug
-200
-3600
-user
-Team slug update per week.
-api-teams-update-slug
-6
-604800
-owner
-Team exclusivity creation per team per hour.
-api-teams-post-git-exclusivity
-10
-3600
-owner
 Team exclusivity update per team per hour.
 api-teams-patch-git-exclusivity
 10
 3600
-owner
-Team exclusivity delete per team per hour.
-api-teams-delete-git-exclusivity
-10
-3600
-owner
-Team exclusivity list per user per minute.
-api-teams-list-git-exclusivity
-120
-60
-user
-Git exclusivity get per user per minute.
-api-teams-get-git-exclusivity
-120
-60
-user
-Preview Deployment Suffix updates per day.
-api-teams-update-preview-deployment-suffix
-10
-86400
-owner
-Team member deletion per ten minutes.
-api-team-members-delete
-500
-600
-owner
-Team member retrieval per minute.
-api-team-members-get
-120
-60
-owner
-Team member update per ten minutes.
-api-team-members-patch
-40
-600
 owner
 Team member creation per hour (Free).
 api-team-members-post-free
@@ -1130,175 +965,10 @@ api-team-members-post-enterprise
 300
 3600
 owner
-Team member creation (batch)
-api-team-members-post-batch
-1
-1
-owner
-Team invite requests per hour.
-api-team-members-post-request
-10
-3600
-user
 Team invite retrieval per minute.
 api-team-members-get-invite
 120
 60
-owner
-Requests to bulk update project retention per minute.
-api-teams-bulk-update-project-retention
-1
-60
-owner
-Requests to list teams eligible for merge per minute.
-api-merge-list
-60
-60
-user
-Requests to get the status of a merge per minute.
-api-merge-status
-120
-60
-user
-Requests to create merge plans per minute.
-api-merge-plan
-20
-60
-user
-Requests to create merge plans per minute.
-api-merge-start
-20
-60
-user
-Organizations retrieval per minute.
-api-organizations-get
-120
-60
-owner
-User retrieval per minute.
-api-www-user-get
-500
-60
-owner
-User update per minute.
-api-www-user-patch
-60
-60
-owner
-Username update per week.
-api-www-user-update-username
-6
-604800
-owner
-Uploads per day (Free).
-api-upload-free
-5000
-86400
-owner
-Uploads per day (Pro).
-api-upload-paid
-40000
-86400
-owner
-Uploads per day (Enterprise).
-api-upload-enterprise
-80000
-86400
-owner
-API key creation per team per hour.
-api-keys-post-team
-500
-3600
-team
-API key creation per user per hour.
-api-keys-post-user
-32
-3600
-user
-API key budget updates per team per hour.
-api-keys-quota-patch-team
-2000
-3600
-team
-API key budget updates per user per hour.
-api-keys-quota-patch-user
-1000
-3600
-user
-Token retrieval per minute.
-api-user-tokens-get
-160
-60
-owner
-Token creation per hour.
-api-user-tokens-post
-32
-3600
-owner
-Token deletion per ten minutes.
-api-user-tokens-delete
-120
-600
-owner
-Bulk token deletion per hour.
-api-user-tokens-delete-all
-5
-3600
-owner
-Payment method update per day.
-api-billing-sources-post
-10
-86400
-owner
-Payment method setup per hour
-api-billing-sources-setup
-10
-3600
-owner
-Balance due retrieval per minute.
-billing-invoices-balance-due
-70
-60
-owner
-Overdue invoices retrieval per minute.
-billing-invoices-overdue
-70
-60
-owner
-Upcoming invoice retrieval per minute.
-billing-invoices-upcoming-invoice
-70
-60
-owner
-Invoice Settings updates per ten minutes.
-billing-invoices-update-invoice-settings
-10
-600
-owner
-Concurrent Builds updates per ten minutes.
-billing-invoices-update-concurrent-builds
-10
-600
-owner
-Monitoring updates per ten minutes.
-billing-invoices-update-monitoring
-10
-600
-owner
-Web Analytics updates per ten minutes.
-billing-invoices-update-web-analytics
-10
-600
-owner
-Preview Deployment Suffix updates per ten minutes.
-billing-invoices-update-preview-deployment-suffix
-10
-600
-owner
-Team Level Password Protection updates per ten minutes.
-billing-invoices-update-password-protection
-10
-600
 owner
 Alias retrieval per ten minutes.
 now-alias-get
@@ -1360,18 +1030,738 @@ now-rm
 200
 600
 owner
+Integration retrieval per minute (Single).
+api-integrations-integration-get
+100
+60
+user
+MCP domain search requests per minute per IP.
+mcp-domain-search
+100
+60
+user
+Integration favorite retrieval per minute.
+api-integrations-fav-get
+100
+60
+user
+Integration favorite update per minute.
+api-integrations-fav-patch
+120
+3600
+user
+Integration configuration permissions retrieval per minute (All).
+api-integrations-configuration-get-permissions
+60
+60
+user
+Integration metadata retrieval per minute.
+api-integrations-metadata-get
+300
+60
+user
+Integration metadata creation per minute.
+api-integrations-metadata-post
+300
+60
+user
+Integration metadata deletion per minute.
+api-integrations-metadata-delete
+60
+60
+user
+Integration logs retrieval per minute.
+api-integrations-log-drains-get
+100
+60
+user
+Integration logs creation per minute.
+api-integrations-log-drains-post
+20
+60
+user
+Integration logs deletion per minute.
+api-integrations-log-drain-delete
+60
+60
+user
+Update notification settings preferences.
+api-notifications-update-preferences
+20
+60
+user
+Stores get retrieval per minute.
+api-storage-stores-get
+200
+60
+user
+Accept storage terms of service.
+api-storage-accept-tos
+100
+60
+user
+Store get retrieval per minute.
+api-storage-store-get
+400
+60
+user
+Access credentials per minute.
+api-storage-get-token-set
+1000
+60
+user
+Blob stores create per minute.
+api-storage-blob-store-create
+100
+60
+user
+Blob stores create per minute for Hobby teams.
+api-storage-blob-store-create-hobby
+10
+60
+user
+Blob stores update per minute.
+api-storage-blob-store-update
+100
+60
+user
+Blob stores delete per minute.
+api-storage-blob-store-delete
+100
+60
+user
+Postgres stores create per minute.
+api-storage-postgres-store-create
+100
+60
+user
+Postgres stores update per minute.
+api-storage-postgres-store-update
+100
+60
+user
+Postgres stores delete per minute.
+api-storage-postgres-store-delete
+100
+60
+user
+Postgres stores warm-up per minute.
+api-storage-postgres-store-warm
+100
+60
+user
+Stores connect per minute.
+api-storage-connect-store-project
+100
+60
+user
+Stores disconnect per minute.
+api-storage-disconnect-store-project
+100
+60
+user
+Store RW token revocations per minute.
+api-storage-revoke-store-rw-token
+20
+60
+user
+Store RW token restorations per minute.
+api-storage-restore-store-rw-token
+20
+60
+user
+Integration stores create per minute.
+api-storage-integration-store-create
+100
+60
+user
+Integration stores update per minute.
+api-storage-integration-store-update
+100
+60
+user
+Integration stores delete per minute.
+api-storage-integration-store-delete
+100
+60
+user
+Integration stores repl commandse per minute.
+api-storage-integration-store-repl
+100
+60
+user
+Stores rotate default store token set per minute.
+api-storage-rotate-default-store-token-set
+100
+60
+user
+Transfer Stores per minute.
+api-storage-transfer
+100
+60
+user
+Stores set locked per minute.
+api-storage-set-store-locked
+100
+60
+user
+Vercel Blob Simple Operations per minute for Hobby plan.
+api-blob-simple-operation-hobby
+1200
+60
+team
+Vercel Blob Advanced Operations per minute for Hobby plan.
+api-blob-advanced-operation-hobby
+1500
+60
+team
+Ip Blocking create per minute.
+api-ip-blocking-create
+60
+60
+user
+Ip Blocking list executed per minute.
+api-ip-blocking-list
+100
+60
+user
+Ip Blocking reads executed per minute.
+api-ip-blocking-get
+100
+60
+user
+Ip Blocking delete per minute.
+api-ip-blocking-delete
+100
+60
+user
+IP Bypass reads per minute.
+api-security-ip-bypass-read
+100
+60
+user
+IP Bypass updates per minute.
+api-security-ip-bypass-write
+30
+60
+user
+Attack Status
+api-security-firewall-attack-status
+20
+60
+user
+Project Bulk Redirect reads per minute
+api-bulk-redirects-get
+200
+60
+owner
+Project Bulk Redirect mutations per minute
+api-bulk-redirects-update
+30
+60
+owner
+Project Bulk Redirect version reads per minute
+api-bulk-redirects-versions-get
+500
+60
+owner
+Project Bulk Redirect version updates per minute
+api-bulk-redirects-versions-update
+20
+60
+owner
+Project Bulk Redirect settings reads per minute
+api-bulk-redirects-settings-get
+300
+60
+owner
+Project Bulk Redirect settings updates per minute
+api-bulk-redirects-settings-update
+10
+60
+owner
+Project custom environment pack settings updates per minute
+api-custom-environments-settings-update
+10
+60
+owner
+AI rule generation per minute.
+api-nl-rule-generation
+60
+60
+owner
+Project Routes reads per minute
+api-project-routes-get
+200
+60
+owner
+Project Routes mutations per minute
+api-project-routes-update
+60
+60
+owner
+Project Routes version reads per minute
+api-project-routes-versions-get
+500
+60
+owner
+Project Routes version updates per minute
+api-project-routes-versions-update
+20
+60
+owner
+Vade runtime fix trigger requests per minute.
+api-vade-runtime-fix
+100
+60
+owner
+Sandbox control plane requests per minute for Pro plan.
+api-sandboxes-control-plane-pro
+10000
+60
+owner
+Sandbox control plane requests per minute for Enterprise plan.
+api-sandboxes-control-plane-enterprise
+100000
+60
+owner
+Drive control plane requests per minute for Pro plan.
+api-drives-control-plane-pro
+10000
+60
+owner
+Drive control plane requests per minute for Enterprise plan.
+api-drives-control-plane-enterprise
+100000
+60
+owner
+VCR registry (Docker) requests per minute for Pro plan.
+api-vcr-registry-pro
+5000
+60
+owner
+VCR registry (Docker) requests per minute for Enterprise plan.
+api-vcr-registry-enterprise
+10000
+60
+owner
+Artifacts requests per minute (Paid).
+api-artifacts-paid
+30000
+60
+owner
+Vercel Blob Simple Operations per minute for Pro plan.
+api-blob-simple-operation-pro
+7200
+60
+team
+Vercel Blob Simple Operations per minute for Enterprise plan.
+api-blob-simple-operation-enterprise
+9000
+60
+team
+Vercel Blob Advanced Operations per minute for Pro plan.
+api-blob-advanced-operation-pro
+4500
+60
+team
+Vercel Blob Advanced Operations per minute for Enterprise plan.
+api-blob-advanced-operation-enterprise
+7500
+60
+team
 Integration job creation per five minutes.
 integration-job-creation
 100
 300
 owner
-Integration retrieval per minute (All).
-api-integrations-integrations-get
+Deploy hook triggers per hour.
+api-deploy-hook-trigger
+60
+3600
+owner
+Uploads per day (Free).
+api-upload-free
+5000
+86400
+owner
+Uploads per day (Pro).
+api-upload-paid
+40000
+86400
+owner
+Uploads per day (Enterprise).
+api-upload-enterprise
+80000
+86400
+owner
+Integration app install status retrieval per minute.
+api-integrations-app-install-status
+60
+60
+user
+Suggested teams retrieval per minute.
+api-integrations-suggested-teams
+30
+60
+user
+Check retrieval per minute.
+api-checks-get-all-checks
+500
+60
+user
+Check retrieval per minute.
+api-checks-get-check
+500
+60
+user
+Checks retrieval per minute.
+api-checks-get-all-checks-v2
+300
+60
+owner
+Check retrieval per minute.
+api-checks-get-check-v2
+300
+60
+owner
+Check runs retrieval per minute.
+api-checks-get-all-check-runs-v2
+500
+60
+owner
+Check runs for check retrieval per minute.
+api-checks-get-run-for-check-v2
+500
+60
+owner
+Check run log retrieval per minute.
+api-checks-get-check-run-logs
+60
+60
+owner
+Check runs retrieval per minute.
+api-checks-get-check-run-v2
+500
+60
+owner
+Project domains get per minute.
+api-projects-domains-get
+500
+60
+user
+Project domains verification per minute.
+api-projects-domains-verify
 100
 60
 user
-Integration retrieval per minute (Single).
-api-integrations-integration-get
+Project domain creation, update, or remove per minute.
+api-projects-domains-post
+100
+60
+owner
+Global Config writes per hour (Paid).
+api-global-config-update
+100
+3600
+owner
+Global Config writes per month (Free).
+api-global-config-update-free
+250
+2592000
+owner
+Global Config token changes per day.
+api-global-config-edit-tokens
+500
+86400
+owner
+Global Config deletions per 5 minutes.
+api-global-config-delete
+60
+300
+owner
+Global Configs reads per minute.
+api-global-configs-get
+500
+60
+owner
+Global Config reads per minute.
+api-global-config-get
+500
+60
+owner
+Global Config schema reads per minute.
+api-global-config-schema-get
+500
+60
+owner
+Global Config schema updates per minute.
+api-global-config-schema-update
+60
+60
+owner
+Global Config backup queries per minute.
+api-global-config-backups-get
+100
+60
+owner
+Global Config backup retrievals per minute.
+api-global-config-backup-get
+60
+60
+owner
+Speed Insights aggregate queries executed per hour.
+api-speed-insights-aggregate
+400
+3600
+team
+Compliance document downloads per minute.
+api-compliance-download-document
+30
+60
+user
+Compliance bulk (zip) document downloads per minute.
+api-compliance-bulk-download
+10
+60
+user
+Compliance document list requests per minute.
+api-compliance-list-items
+120
+60
+user
+Compliance item detail requests per minute.
+api-compliance-get-item
+120
+60
+user
+Secure Compute networks created per hour.
+api-connect-create-network
+5
+3600
+owner
+Secure Compute networks deleted per hour.
+api-connect-delete-network
+25
+3600
+owner
+Secure Compute network lists per minute.
+api-connect-list-networks
+250
+60
+owner
+Secure Compute network reads per minute.
+api-connect-read-network
+250
+60
+owner
+Secure Compute network updates per hour.
+api-connect-update-network
+25
+3600
+owner
+Project environment variable pulls per minute.
+api-environment-pull
+500
+60
+owner
+Team deletion per hour.
+api-teams-delete
+20
+3600
+user
+Team retrieval per minute.
+api-teams-get
+600
+60
+user
+Team retrieval per minute.
+api-teams-get-available-roles
+600
+60
+user
+Team update per hour.
+api-teams-patch
+100
+3600
+user
+Team SSO configuration per hour.
+api-teams-sso-configure
+100
+3600
+user
+Team creation per day (Free).
+api-teams-post-free
+5
+86400
+user
+Team creation per day (Paid).
+api-teams-post-paid
+25
+86400
+user
+Team slug creation per hour.
+api-teams-post-slug
+200
+3600
+user
+Team slug update per week.
+api-teams-update-slug
+6
+604800
+owner
+Team exclusivity creation per team per hour.
+api-teams-post-git-exclusivity
+10
+3600
+owner
+Team exclusivity delete per team per hour.
+api-teams-delete-git-exclusivity
+10
+3600
+owner
+Team exclusivity list per user per minute.
+api-teams-list-git-exclusivity
+120
+60
+user
+Git exclusivity get per user per minute.
+api-teams-get-git-exclusivity
+120
+60
+user
+Preview Deployment Suffix updates per day.
+api-teams-update-preview-deployment-suffix
+10
+86400
+owner
+Team member deletion per ten minutes.
+api-team-members-delete
+500
+600
+owner
+Team member retrieval per minute.
+api-team-members-get
+120
+60
+owner
+Team member update per ten minutes.
+api-team-members-patch
+40
+600
+owner
+Team member creation (batch)
+api-team-members-post-batch
+1
+1
+owner
+Team invite requests per hour.
+api-team-members-post-request
+10
+3600
+user
+Requests to bulk update project retention per minute.
+api-teams-bulk-update-project-retention
+1
+60
+owner
+Requests to list teams eligible for merge per minute.
+api-merge-list
+60
+60
+user
+Requests to get the status of a merge per minute.
+api-merge-status
+120
+60
+user
+Requests to create merge plans per minute.
+api-merge-plan
+20
+60
+user
+Requests to create merge plans per minute.
+api-merge-start
+20
+60
+user
+Organizations retrieval per minute.
+api-organizations-get
+120
+60
+owner
+User retrieval per minute.
+api-www-user-get
+500
+60
+owner
+User update per minute.
+api-www-user-patch
+60
+60
+owner
+Username update per week.
+api-www-user-update-username
+6
+604800
+owner
+API key creation per team per hour.
+api-keys-post-team
+500
+3600
+team
+API key creation per user per hour.
+api-keys-post-user
+32
+3600
+user
+API key budget updates per team per hour.
+api-keys-quota-patch-team
+2000
+3600
+team
+API key budget updates per user per hour.
+api-keys-quota-patch-user
+1000
+3600
+user
+Token retrieval per minute.
+api-user-tokens-get
+160
+60
+owner
+Token creation per hour.
+api-user-tokens-post
+32
+3600
+owner
+Token deletion per ten minutes.
+api-user-tokens-delete
+120
+600
+owner
+Bulk token deletion per hour.
+api-user-tokens-delete-all
+5
+3600
+owner
+Recents create per minute.
+api-recents-create
+100
+60
+user
+Recents delete per minute.
+api-recents-delete
+100
+60
+user
+Recents get retrieval per minute.
+api-recents-get
+100
+60
+user
+Integration retrieval per minute (All).
+api-integrations-integrations-get
 100
 60
 user
@@ -1530,11 +1920,6 @@ api-integrations-alloc-resource-token
 30
 60
 user
-MCP domain search requests per minute per IP.
-mcp-domain-search
-100
-60
-user
 Installation Resource secrets update per minute.
 api-integrations-update-resource-secrets
 240
@@ -1554,16 +1939,6 @@ Installation event create per minute.
 api-integrations-create-event
 60
 60
-user
-Integration favorite retrieval per minute.
-api-integrations-fav-get
-100
-60
-user
-Integration favorite update per minute.
-api-integrations-fav-patch
-120
-3600
 user
 Integration configuration creation per minute.
 api-integrations-configuration-post
@@ -1590,11 +1965,6 @@ api-integrations-configuration-get-most-recent
 60
 60
 user
-Integration configuration permissions retrieval per minute (All).
-api-integrations-configuration-get-permissions
-60
-60
-user
 Integration configuration update per minute.
 api-integrations-configuration-patch
 120
@@ -1610,36 +1980,6 @@ api-integrations-configuration-delete
 120
 3600
 owner
-Integration metadata retrieval per minute.
-api-integrations-metadata-get
-300
-60
-user
-Integration metadata creation per minute.
-api-integrations-metadata-post
-300
-60
-user
-Integration metadata deletion per minute.
-api-integrations-metadata-delete
-60
-60
-user
-Integration logs retrieval per minute.
-api-integrations-log-drains-get
-100
-60
-user
-Integration logs creation per minute.
-api-integrations-log-drains-post
-20
-60
-user
-Integration logs deletion per minute.
-api-integrations-log-drain-delete
-60
-60
-user
 Integration webhooks retrieval per minute.
 api-integrations-webhooks-get
 100
@@ -1662,11 +2002,6 @@ api-integrations-webhook-post
 user
 Integration webhooks deletion per minute.
 api-integrations-webhook-delete
-60
-60
-user
-Integration app install status retrieval per minute.
-api-integrations-app-install-status
 60
 60
 user
@@ -1775,11 +2110,6 @@ api-marketplace-update-installation-admins
 60
 60
 user
-Create authorization for a marketplace purchase.
-api-marketplace-billing-authorization-create
-30
-60
-user
 Check marketplace authorization state.
 api-marketplace-billing-authorization-state-read
 500
@@ -1813,6 +2143,131 @@ user
 Webhooks tests per minute.
 api-webhook-test
 60
+60
+user
+Integration installed retrieval per minute (All).
+api-integrations-installed
+20
+60
+user
+State retrieval per minute.
+api-deployment-integrations-get-state
+500
+60
+user
+Deployment integrations skip action.
+api-deployment-integrations-skip
+200
+60
+user
+Requests per minute to fetch the microfrontends groups for a team.
+api-microfrontends-groups
+30
+60
+owner
+Requests per minute to fetch the microfrontends config for a team.
+api-microfrontends-config
+30
+60
+owner
+Plan retrieval per minute.
+api-plan-get
+120
+60
+owner
+Plan update per hour.
+api-plan-put
+60
+3600
+owner
+Payment method update per day.
+api-billing-sources-post
+10
+86400
+owner
+Payment method setup per hour
+api-billing-sources-setup
+10
+3600
+owner
+Balance due retrieval per minute.
+billing-invoices-balance-due
+70
+60
+owner
+Overdue invoices retrieval per minute.
+billing-invoices-overdue
+70
+60
+owner
+Upcoming invoice retrieval per minute.
+billing-invoices-upcoming-invoice
+70
+60
+owner
+Invoice Settings updates per ten minutes.
+billing-invoices-update-invoice-settings
+10
+600
+owner
+Concurrent Builds updates per ten minutes.
+billing-invoices-update-concurrent-builds
+10
+600
+owner
+Monitoring updates per ten minutes.
+billing-invoices-update-monitoring
+10
+600
+owner
+Web Analytics updates per ten minutes.
+billing-invoices-update-web-analytics
+10
+600
+owner
+Preview Deployment Suffix updates per ten minutes.
+billing-invoices-update-preview-deployment-suffix
+10
+600
+owner
+Team Level Password Protection updates per ten minutes.
+billing-invoices-update-password-protection
+10
+600
+owner
+Create authorization for a marketplace purchase.
+api-marketplace-billing-authorization-create
+30
+60
+user
+Events retrieval per minute.
+api-events-get
+60
+60
+user
+Event types listing per minute.
+api-events-list-types
+60
+60
+user
+Events retrieval per minute.
+api-events-audit-log-post
+10
+60
+user
+Download Audit Log exports per minute.
+api-events-audit-log-get
+5
+60
+user
+Setup up Audit Log Stream per minute
+api-events-audit-log-stream
+10
+60
+user
+Check Audit Log Stream status per minute
+api-events-audit-log-stream-status
+30
 60
 user
 Log Drain retrieval per minute.
@@ -1895,16 +2350,6 @@ api-integrations-log-drains-allowed-domains
 100
 60
 user
-Suggested teams retrieval per minute.
-api-integrations-suggested-teams
-30
-60
-user
-Integration installed retrieval per minute (All).
-api-integrations-installed
-20
-60
-user
 Integration otel endpoint creation/updates per minute.
 api-integrations-otel-endpoint-upsert
 20
@@ -1920,339 +2365,9 @@ api-integrations-otel-endpoint-delete
 60
 60
 user
-Check retrieval per minute.
-api-checks-get-all-checks
-500
-60
-user
-Check retrieval per minute.
-api-checks-get-check
-500
-60
-user
-Checks retrieval per minute.
-api-checks-get-all-checks-v2
-300
-60
-owner
-Check retrieval per minute.
-api-checks-get-check-v2
-300
-60
-owner
-Check runs retrieval per minute.
-api-checks-get-all-check-runs-v2
-500
-60
-owner
-Check runs for check retrieval per minute.
-api-checks-get-run-for-check-v2
-500
-60
-owner
-Check run log retrieval per minute.
-api-checks-get-check-run-logs
-60
-60
-owner
-Check runs retrieval per minute.
-api-checks-get-check-run-v2
-500
-60
-owner
-State retrieval per minute.
-api-deployment-integrations-get-state
-500
-60
-user
-Deployment integrations skip action.
-api-deployment-integrations-skip
-200
-60
-user
-Global Config writes per hour (Paid).
-api-global-config-update
-100
-3600
-owner
-Global Config writes per month (Free).
-api-global-config-update-free
-250
-2592000
-owner
-Global Config token changes per day.
-api-global-config-edit-tokens
-500
-86400
-owner
-Global Config deletions per 5 minutes.
-api-global-config-delete
-60
-300
-owner
-Global Configs reads per minute.
-api-global-configs-get
-500
-60
-owner
-Global Config reads per minute.
-api-global-config-get
-500
-60
-owner
-Global Config schema reads per minute.
-api-global-config-schema-get
-500
-60
-owner
-Global Config schema updates per minute.
-api-global-config-schema-update
-60
-60
-owner
-Global Config backup queries per minute.
-api-global-config-backups-get
-100
-60
-owner
-Global Config backup retrievals per minute.
-api-global-config-backup-get
-60
-60
-owner
 Endpoint Verification retrieval per minute.
 api-endpoint-verification-post
 100
-60
-user
-Secure Compute networks created per hour.
-api-connect-create-network
-5
-3600
-owner
-Secure Compute networks deleted per hour.
-api-connect-delete-network
-25
-3600
-owner
-Secure Compute network lists per minute.
-api-connect-list-networks
-250
-60
-owner
-Secure Compute network reads per minute.
-api-connect-read-network
-250
-60
-owner
-Secure Compute network updates per hour.
-api-connect-update-network
-25
-3600
-owner
-Recents create per minute.
-api-recents-create
-100
-60
-user
-Recents delete per minute.
-api-recents-delete
-100
-60
-user
-Recents get retrieval per minute.
-api-recents-get
-100
-60
-user
-Update notification settings preferences.
-api-notifications-update-preferences
-20
-60
-user
-Stores get retrieval per minute.
-api-storage-stores-get
-200
-60
-user
-Accept storage terms of service.
-api-storage-accept-tos
-100
-60
-user
-Store get retrieval per minute.
-api-storage-store-get
-400
-60
-user
-Access credentials per minute.
-api-storage-get-token-set
-1000
-60
-user
-Blob stores create per minute.
-api-storage-blob-store-create
-100
-60
-user
-Blob stores create per minute for Hobby teams.
-api-storage-blob-store-create-hobby
-10
-60
-user
-Blob stores update per minute.
-api-storage-blob-store-update
-100
-60
-user
-Blob stores delete per minute.
-api-storage-blob-store-delete
-100
-60
-user
-Postgres stores create per minute.
-api-storage-postgres-store-create
-100
-60
-user
-Postgres stores update per minute.
-api-storage-postgres-store-update
-100
-60
-user
-Postgres stores delete per minute.
-api-storage-postgres-store-delete
-100
-60
-user
-Postgres stores warm-up per minute.
-api-storage-postgres-store-warm
-100
-60
-user
-Stores connect per minute.
-api-storage-connect-store-project
-100
-60
-user
-Stores disconnect per minute.
-api-storage-disconnect-store-project
-100
-60
-user
-Store RW token revocations per minute.
-api-storage-revoke-store-rw-token
-20
-60
-user
-Store RW token restorations per minute.
-api-storage-restore-store-rw-token
-20
-60
-user
-Integration stores create per minute.
-api-storage-integration-store-create
-100
-60
-user
-Integration stores update per minute.
-api-storage-integration-store-update
-100
-60
-user
-Integration stores delete per minute.
-api-storage-integration-store-delete
-100
-60
-user
-Integration stores repl commandse per minute.
-api-storage-integration-store-repl
-100
-60
-user
-Stores rotate default store token set per minute.
-api-storage-rotate-default-store-token-set
-100
-60
-user
-Transfer Stores per minute.
-api-storage-transfer
-100
-60
-user
-Stores set locked per minute.
-api-storage-set-store-locked
-100
-60
-user
-Vercel Blob Simple Operations per minute for Hobby plan.
-api-blob-simple-operation-hobby
-1200
-60
-team
-Vercel Blob Simple Operations per minute for Pro plan.
-api-blob-simple-operation-pro
-7200
-60
-team
-Vercel Blob Simple Operations per minute for Enterprise plan.
-api-blob-simple-operation-enterprise
-9000
-60
-team
-Vercel Blob Advanced Operations per minute for Hobby plan.
-api-blob-advanced-operation-hobby
-1500
-60
-team
-Vercel Blob Advanced Operations per minute for Pro plan.
-api-blob-advanced-operation-pro
-4500
-60
-team
-Vercel Blob Advanced Operations per minute for Enterprise plan.
-api-blob-advanced-operation-enterprise
-7500
-60
-team
-Ip Blocking create per minute.
-api-ip-blocking-create
-60
-60
-user
-Ip Blocking list executed per minute.
-api-ip-blocking-list
-100
-60
-user
-Ip Blocking reads executed per minute.
-api-ip-blocking-get
-100
-60
-user
-Ip Blocking delete per minute.
-api-ip-blocking-delete
-100
-60
-user
-Speed Insights aggregate queries executed per hour.
-api-speed-insights-aggregate
-400
-3600
-team
-IP Bypass reads per minute.
-api-security-ip-bypass-read
-100
-60
-user
-IP Bypass updates per minute.
-api-security-ip-bypass-write
-30
-60
-user
-Attack Status
-api-security-firewall-attack-status
-20
 60
 user
 Observability Plus project configuration changes per team-project per week.
@@ -2260,64 +2375,74 @@ api-observability-configuration-projects-weekly
 5
 604800
 owner
-Project Bulk Redirect reads per minute
-api-bulk-redirects-get
-200
+Sandbox control plane requests per minute for Hobby plan.
+api-sandboxes-control-plane-hobby
+1000
 60
 owner
-Project Bulk Redirect mutations per minute
-api-bulk-redirects-update
+Drive control plane requests per minute for Hobby plan.
+api-drives-control-plane-hobby
+1000
+60
+owner
+Drive filesystem reads per minute for Hobby plan. Each read starts a drive cell.
+api-drives-fs-read-hobby
+10
+60
+owner
+Drive filesystem reads per minute for Pro plan. Each read starts a drive cell.
+api-drives-fs-read-pro
 30
 60
 owner
-Project Bulk Redirect version reads per minute
-api-bulk-redirects-versions-get
-500
+Drive filesystem reads per minute for Enterprise plan. Each read starts a drive cell.
+api-drives-fs-read-enterprise
+60
 60
 owner
-Project Bulk Redirect version updates per minute
-api-bulk-redirects-versions-update
-20
+Drive filesystem writes per minute for Hobby plan. A drive takes one write at a time.
+api-drives-fs-write-hobby
+60
 60
 owner
-Project Bulk Redirect settings reads per minute
-api-bulk-redirects-settings-get
+Drive filesystem writes per minute for Pro plan. A drive takes one write at a time.
+api-drives-fs-write-pro
 300
 60
 owner
-Project Bulk Redirect settings updates per minute
-api-bulk-redirects-settings-update
-10
+Drive filesystem writes per minute for Enterprise plan. A drive takes one write at a time.
+api-drives-fs-write-enterprise
+600
 60
 owner
-Project custom environment pack settings updates per minute
-api-custom-environments-settings-update
-10
+Drive and drive snapshot deletions per second.
+api-drives-control-plane-delete
+20
+1
+owner
+Sandbox, snapshot and drive deletions per second.
+api-sandboxes-control-plane-delete
+20
+1
+owner
+VCR management API requests per minute for Hobby plan.
+api-vcr-crud-hobby
+100
 60
 owner
-AI rule generation per minute.
-api-nl-rule-generation
-60
-60
-owner
-Project Routes reads per minute
-api-project-routes-get
-200
-60
-owner
-Project Routes mutations per minute
-api-project-routes-update
-60
-60
-owner
-Project Routes version reads per minute
-api-project-routes-versions-get
+VCR management API requests per minute for Pro plan.
+api-vcr-crud-pro
 500
 60
 owner
-Project Routes version updates per minute
-api-project-routes-versions-update
-20
+VCR management API requests per minute for Enterprise plan.
+api-vcr-crud-enterprise
+1000
+60
+owner
+VCR registry (Docker) requests per minute for Hobby plan.
+api-vcr-registry-hobby
+1000
 60
 owner
 Vade review configuration requests per minute.
@@ -2327,11 +2452,6 @@ api-vade-configure
 owner
 Vade tasks retrieval requests per minute.
 api-vade-tasks
-100
-60
-owner
-Vade runtime fix trigger requests per minute.
-api-vade-runtime-fix
 100
 60
 owner
@@ -2410,131 +2530,11 @@ api-vade-automations-runs
 250
 60
 owner
-Sandbox control plane requests per minute for Hobby plan.
-api-sandboxes-control-plane-hobby
-1000
-60
-owner
-Sandbox control plane requests per minute for Pro plan.
-api-sandboxes-control-plane-pro
-10000
-60
-owner
-Sandbox control plane requests per minute for Enterprise plan.
-api-sandboxes-control-plane-enterprise
-100000
-60
-owner
-Drive control plane requests per minute for Hobby plan.
-api-drives-control-plane-hobby
-1000
-60
-owner
-Drive control plane requests per minute for Pro plan.
-api-drives-control-plane-pro
-10000
-60
-owner
-Drive control plane requests per minute for Enterprise plan.
-api-drives-control-plane-enterprise
-100000
-60
-owner
-Drive filesystem reads per minute for Hobby plan. Each read starts a drive cell.
-api-drives-fs-read-hobby
-10
-60
-owner
-Drive filesystem reads per minute for Pro plan. Each read starts a drive cell.
-api-drives-fs-read-pro
-30
-60
-owner
-Drive filesystem reads per minute for Enterprise plan. Each read starts a drive cell.
-api-drives-fs-read-enterprise
-60
-60
-owner
-Drive filesystem writes per minute for Hobby plan. A drive takes one write at a time.
-api-drives-fs-write-hobby
-60
-60
-owner
-Drive filesystem writes per minute for Pro plan. A drive takes one write at a time.
-api-drives-fs-write-pro
-300
-60
-owner
-Drive filesystem writes per minute for Enterprise plan. A drive takes one write at a time.
-api-drives-fs-write-enterprise
-600
-60
-owner
-Drive and drive snapshot deletions per second.
-api-drives-control-plane-delete
-20
-1
-owner
-Sandbox, snapshot and drive deletions per second.
-api-sandboxes-control-plane-delete
-20
-1
-owner
 Manual AI code review requests per minute.
 api-vade-request-review
 30
 60
 owner
-VCR management API requests per minute for Hobby plan.
-api-vcr-crud-hobby
-100
-60
-owner
-VCR management API requests per minute for Pro plan.
-api-vcr-crud-pro
-500
-60
-owner
-VCR management API requests per minute for Enterprise plan.
-api-vcr-crud-enterprise
-1000
-60
-owner
-VCR registry (Docker) requests per minute for Hobby plan.
-api-vcr-registry-hobby
-1000
-60
-owner
-VCR registry (Docker) requests per minute for Pro plan.
-api-vcr-registry-pro
-5000
-60
-owner
-VCR registry (Docker) requests per minute for Enterprise plan.
-api-vcr-registry-enterprise
-10000
-60
-owner
-Compliance document downloads per minute.
-api-compliance-download-document
-30
-60
-user
-Compliance bulk (zip) document downloads per minute.
-api-compliance-bulk-download
-10
-60
-user
-Compliance document list requests per minute.
-api-compliance-list-items
-120
-60
-user
-Compliance item detail requests per minute.
-api-compliance-get-item
-120
-60
-user
 Dynamic quotas
 Dynamic quotas
 cap how fast your provisioning rate for a resource can grow. They do not cap the total number of actions in a fixed window.

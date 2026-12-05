@@ -1,6 +1,6 @@
 Neon plans - Neon Docs
 Skip to main content
-Egress is now 10% cheaper, and every paid project still includes 500 GB a month
+Build Durable Streams on Neon: resumable agent streaming that survives refreshes and works across devices
 Docs
 Get started
 Concepts

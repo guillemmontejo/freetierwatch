@@ -316,6 +316,8 @@ Multi-service architectures
 Data storage
 Render Postgres
 Render Key Value (Redis®-compatible)
+Shared filesystems
+Alpha
 Persistent disks
 Deploys
 How deploys work
@@ -345,6 +347,8 @@ Create & configure sandboxes
 Execute commands
 Upload & download files
 Manage snapshots
+Mount a shared filesystem
+Alpha
 Use with…
 Claude Managed Agents
 Cursor Cloud Agents

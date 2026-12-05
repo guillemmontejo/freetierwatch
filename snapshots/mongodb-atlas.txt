@@ -337,6 +337,10 @@ search
 nodes, or other workload-isolation nodes. You can configure dedicated nodes only on
 M10+
 clusters.
+Minimum TLS Protocol Version
+You can&#x27;t
+set the minimum TLS protocol version
+for Free clusters.
 For general guidance on MongoDB version numbering, release types, and upgrade paths, see
 MongoDB Versions and Upgrade Paths.
 Operational Limits

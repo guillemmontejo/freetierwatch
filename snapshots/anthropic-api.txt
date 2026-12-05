@@ -1161,9 +1161,7 @@ Why it doesn’t apply
 Batch API discount
 Sessions are stateful and interactive. There is no batch mode.
 Cloud platform pricing
-Not available on partner-operated cloud platforms
-, except Amazon Bedrock. There, AWS bills sessions, and the Claude Managed Agents rates on this page don’t apply
-.
+Not available on partner-operated cloud platforms, except Amazon Bedrock. There, AWS bills sessions, and the Claude Managed Agents rates on this page don’t apply.
 Session runtime
 SKU
 Rate
