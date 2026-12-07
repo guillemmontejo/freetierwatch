@@ -1,6 +1,3 @@
-At AWS re:Invent?
-Visit us in Booth #1312
-Learn more
 Downloads
 Contact Us
 Grafana Cloud
