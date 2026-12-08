@@ -108,6 +108,14 @@ In this article
 GitHub Actions billing
 Understand which runner and storage costs your plan covers, how usage measured in different units draws from the included compute usage, and when additional charges apply.
 Copy markdown
+Copy markdown
+Use with any LLM
+View as Markdown
+(opens in new tab)
+Open page in another tab
+Ask Copilot
+(opens in new tab)
+Open directly in Copilot Chat
 In this article
 How use of GitHub Actions is measured
 How storage billing works

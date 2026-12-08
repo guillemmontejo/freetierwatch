@@ -1,6 +1,6 @@
 Neon plans - Neon Docs
 Skip to main content
-Build Durable Streams on Neon: resumable agent streaming that survives refreshes and works across devices
+We ran a software factory for a month and tracked where the tokens went
 Docs
 Get started
 Concepts

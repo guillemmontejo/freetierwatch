@@ -1686,9 +1686,19 @@ api-merge-start
 20
 60
 user
+Organization team deletion per minute.
+api-organizations-delete-team
+60
+60
+owner
 Organizations retrieval per minute.
 api-organizations-get
 120
+60
+owner
+Organization team creation or addition per minute.
+api-organizations-post-team
+60
 60
 owner
 User retrieval per minute.
@@ -2386,19 +2396,34 @@ api-drives-control-plane-hobby
 1000
 60
 owner
-Drive filesystem reads per minute for Hobby plan. Each read starts a drive cell.
+Drive filesystem reads per minute for Hobby plan that first have to get the drive or snapshot ready.
 api-drives-fs-read-hobby
 10
 60
 owner
-Drive filesystem reads per minute for Pro plan. Each read starts a drive cell.
+Drive filesystem reads per minute for Pro plan that first have to get the drive or snapshot ready.
 api-drives-fs-read-pro
 30
 60
 owner
-Drive filesystem reads per minute for Enterprise plan. Each read starts a drive cell.
+Drive filesystem reads per minute for Enterprise plan that first have to get the drive or snapshot ready.
 api-drives-fs-read-enterprise
 60
+60
+owner
+Drive filesystem reads per minute for Hobby plan of a drive or snapshot that is still ready from an earlier read.
+api-drives-fs-warm-read-hobby
+100
+60
+owner
+Drive filesystem reads per minute for Pro plan of a drive or snapshot that is still ready from an earlier read.
+api-drives-fs-warm-read-pro
+300
+60
+owner
+Drive filesystem reads per minute for Enterprise plan of a drive or snapshot that is still ready from an earlier read.
+api-drives-fs-warm-read-enterprise
+600
 60
 owner
 Drive filesystem writes per minute for Hobby plan. A drive takes one write at a time.

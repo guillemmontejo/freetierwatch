@@ -89,7 +89,8 @@ This ensures that your account remains in good standing, and helps us mitigate r
 - **Pro** is for professional developers and their teams shipping to production
 - **Enterprise** is for dev teams building and deploying production applications with the need for enterprise features related to compliance, SLAs, and account management
 ### Can I upgrade or downgrade at any time?
-You can upgrade any time, and when you do, you will get to the features of your new plan, as well as access to more powerful resources, immediately. When you downgrade, the changes will take effect at the beginning of your next billing cycle.
+You can upgrade at any time. You get access to the new plan's features and resource limits as soon as the upgrade completes.
+A downgrade from Pro to Hobby takes effect immediately. Railway prorates the subscription fees for the rest of the cycle.
 ### What is the difference between subscription and resource usage?
 There are two main components to your bill:
 | Component | Description |

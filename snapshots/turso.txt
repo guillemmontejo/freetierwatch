@@ -338,6 +338,7 @@ Changelog
 Releases
 Turso vs Neon
 Turso vs Postgres
+Turso vs SQLite
 Company
 About
 Contact Us

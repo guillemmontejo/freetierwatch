@@ -42,7 +42,7 @@ Changelog
 Docs
 Pricing
 npm
-3.2M weekly
+3.1M weekly
 GitHub
 24,046 stars
 Log in
