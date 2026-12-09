@@ -71,6 +71,22 @@ User Management
 Authentication
 Breached Passwords
 Embedded Login
+ENTERPRISE CONNECTIVITY
+Single Sign-On
+Multifactor Authentication
+Login Security
+Organizations
+AUTHORIZATION
+Fine-Grained Authorization
+Access Management
+Machine-to-machine
+Token Vault
+PLATFORM & EXTENSIBILITY
+Cloud Deployments
+Actions
+Forms
+Highly Regulated Identity
+Extensibility
 Solutions
 USE CASES
 Enterprise
@@ -78,12 +94,26 @@ B2B SaaS
 B2B Connect
 B2C
 Startups
+Special Pricing
 Nonprofits
+Special Pricing
 WHO IT’S FOR
 Financial Services
 Healthcare
 Retail
 Partners
+TRENDING
+Customer Identity Trends Report
+Ship AI Agents
+Architecture Playbooks
+Identity
+Connect
+Assessments
+Customer Identity Score
+FEATURED CONTENT
+EBOOK
+The Identity Layer Behind
+Agentic Commerce
 Library
 EXPLORE BY TOPIC
 AI
@@ -103,6 +133,17 @@ Upcoming Webinars
 Whitepapers
 Browse resources
 →
+EDUCATION
+Auth0 Learning
+↗
+Intro to IAM (CIAM)
+Zero Index Newsletter
+↗
+Customer Stories
+FEATURED CONTENT
+Report
+The Customer Identity
+Trends Report
 Pricing
 Language
 Deutsch

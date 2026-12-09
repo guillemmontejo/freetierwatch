@@ -362,9 +362,7 @@ Intro to workflows
 Tutorial
 Limits & pricing
 How to…
-Define tasks
-Define flows
-New
+Define flows and tasks
 Trigger runs
 Develop locally
 SDK/CLI reference

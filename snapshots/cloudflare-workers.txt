@@ -1240,8 +1240,7 @@ Vite plugin
 Overview
 Get started
 Tutorial - React SPA with an API
-v2 beta
-Beta
+Migrate from v1 to v2
 Vite+ on Workers
 Reference
 API

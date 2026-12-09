@@ -92,9 +92,9 @@ Built for peace of mind.
 Security & Compliance
 Built for peace of mind.
 Solutions
-Algolia + Walgreens
-See how Walgreens doubled search conversion with Algolia.
-Read the case study
+Connect AI agents to your Algolia data
+Algolia MCP Server gives agents a governed way to search, retrieve, recommend, and analyze Algolia data in real time.
+Explore Algolia MCP
 Industries
 SEE ALL
 Auto Parts
@@ -798,14 +798,11 @@ Trust Center
 Privacy Policy
 Terms of service
 Acceptable Use Policy
-✕
-Hi there 👋 Need assistance? Click
-here
-to allow functional cookies to launch our chat agent.
-1
-✕
-Thanks for visiting! 👋 I can help answer any questions about Algolia.
-Hey! 👋 Got questions about pricing or plans?
-Want to skip the form and book some time with our team right now?
-Hey there! Would you like to book a meeting with our sales team now?
-Thanks for visiting! 👋 I can help answer any questions about Algolia.
+Hi there 👋 Need assistance? Allow functional cookies to launch our chat agent.
+Cookie preferences cannot be opened right now.
+Contact us
+Manage cookie preferences
+Chat is loading.
+Chat did not load.
+Contact us
+Ask Algolia

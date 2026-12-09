@@ -1179,6 +1179,11 @@ rescheduling
 , or
 terminated
 does not count toward runtime.
+A session with async tools stays
+running
+while other work continues, even when a tool call waits for your answer. See the
+cost and budgets of async tools
+.
 
 Session runtime replaces the
 code execution

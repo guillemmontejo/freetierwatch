@@ -129,14 +129,12 @@ Get Support
 Developer Network
 Company
 Company
-Who we are
-Mapbox Values
-About Mapbox Technologies
+About us
 Careers
-Work at Mapbox
 Hiring
 Mapbox Culture
 Diversity, Equity & Inclusion
+About Mapbox Technologies
 impact
 Sustainability
 Nonprofit Support
@@ -156,7 +154,7 @@ Get Help
 Support
 Security
 Pricing
-Contact us
+Contact sales
 Products
 Maps
 Navigation
@@ -282,14 +280,12 @@ Get Support
 Developer Network
 Company
 Company
-Who we are
-Mapbox Values
-About Mapbox Technologies
+About us
 Careers
-Work at Mapbox
 Hiring
 Mapbox Culture
 Diversity, Equity & Inclusion
+About Mapbox Technologies
 impact
 Sustainability
 Nonprofit Support
@@ -1298,12 +1294,11 @@ Blog
 Webinars
 Downloadables
 Company
-Who we are
-What we do
-What we value
-Newsroom
+About us
 Careers
 HIRING
+What we do
+Newsroom
 Sustainability
 Nonprofit support
 All Rights Reserved © Mapbox

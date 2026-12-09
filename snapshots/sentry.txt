@@ -11,6 +11,8 @@ Platform
 Platform
 Products
 Error Monitoring
+Seer
+New
 Logs
 Session Replay
 Metrics
@@ -24,8 +26,6 @@ Uptime Monitoring
 Labs
 New
 (opens in a new tab)
-Seer
-New
 Integrations
 Github
 Slack logo
@@ -37,6 +37,8 @@ Sentry MCP
 All Integrations
 Products
 Error Monitoring
+Seer
+New
 Logs
 Session Replay
 Metrics
@@ -50,8 +52,6 @@ Uptime Monitoring
 Labs
 New
 (opens in a new tab)
-Seer
-New
 Integrations
 Github
 Slack logo
