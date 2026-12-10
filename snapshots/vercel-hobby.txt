@@ -444,7 +444,7 @@ See the Cron Jobs
 limits
 section for more information about the limits of Cron Jobs on Vercel.
 Vercel Workflows limits
-Vercel Workflows limits the size and throughput of each workflow run, including events and steps per run, payload size, stored data per run, and stream throughput. It also rate limits the requests your team&#x27;s workflows make to the Workflows backend, such as creating events, writing to streams, and reading run data. Requests over the rate limit are retried automatically with backoff, so hitting it slows your workflows down but does not cause them to fail. See
+Vercel Workflows limits the size and throughput of each workflow run, including events per run, payload size, stored data per run, and stream throughput. It also rate limits the requests your team&#x27;s workflows make to the Workflows backend, such as creating events, writing to streams, and reading run data. Requests over the rate limit are retried automatically with backoff, so hitting it slows your workflows down but does not cause them to fail. See
 Workflow limits
 and
 Workflow rate limits

@@ -677,6 +677,7 @@ Absolutely! We believe your data should always be in your control. You can easil
 Product
 Authentication
 Multi-tenancy
+MCP Authentication
 Billing
 MCP server
 CLI

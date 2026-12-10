@@ -133,7 +133,6 @@ About us
 Careers
 Hiring
 Mapbox Culture
-Diversity, Equity & Inclusion
 About Mapbox Technologies
 impact
 Sustainability
@@ -143,7 +142,7 @@ News
 Blog
 Newsroom
 Events
-Developer Blog
+Developer Blog ↗
 Learn
 Customer Showcase
 Webinars
@@ -284,7 +283,6 @@ About us
 Careers
 Hiring
 Mapbox Culture
-Diversity, Equity & Inclusion
 About Mapbox Technologies
 impact
 Sustainability
@@ -294,7 +292,7 @@ News
 Blog
 Newsroom
 Events
-Developer Blog
+Developer Blog ↗
 Learn
 Customer Showcase
 Webinars
@@ -305,10 +303,10 @@ Get Help
 Support
 Security
 Pricing
-Sign up
+Sign up for free
 Log in
 Go to account
-Contact us
+Contact Sales
 Mapbox pricing
 Flexible pricing options so you can build without friction.
 Pay-as-you-go
@@ -1307,9 +1305,9 @@ Privacy
 Security
 Your California Privacy Choices
 Cookie Settings
+Visit Mapbox on BlueSky
 Visit Mapbox on Github
-Visit Mapbox on Github
-Visit Mapbox on Github
+Visit Mapbox on Discord
 Visit Mapbox on Twitter
 Visit Mapbox on LinkedIn
 -->

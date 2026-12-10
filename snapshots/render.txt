@@ -347,6 +347,7 @@ Create & configure sandboxes
 Execute commands
 Upload & download files
 Manage snapshots
+Broker credentials
 Mount a shared filesystem
 Alpha
 Use with…

@@ -12,9 +12,9 @@ Italian
 News:
 Rewind Black Friday across the globe
 Watch now
-News:
-Orange Group deploys Algolia AI agents
-Read more
+Event:
+Visit Algolia at NRF 2027: Booth #5350, January 10-12!
+Learn more
 Company
 Partners
 Support
