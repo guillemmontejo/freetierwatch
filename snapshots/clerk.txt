@@ -676,8 +676,8 @@ Can I export my data?
 Absolutely! We believe your data should always be in your control. You can easily export your user data directly from the dashboard at any time, no assistance needed.
 Product
 Authentication
+Agent Authentication
 Multi-tenancy
-MCP Authentication
 Billing
 MCP server
 CLI

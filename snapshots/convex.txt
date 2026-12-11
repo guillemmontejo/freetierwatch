@@ -44,7 +44,7 @@ Pricing
 npm
 2.9M weekly
 GitHub
-24,055 stars
+24,060 stars
 Log in
 Start building
 Choose Your Plan

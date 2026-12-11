@@ -829,6 +829,8 @@ Pricing
 What&#x27;s in the free tier?
 AI Assistant
 Agent Observability
+AI Investigations
+AI Models
 Application Observability
 Kubernetes Monitoring
 Dashboards & Visualization
@@ -837,7 +839,6 @@ Frontend Observability
 Synthetic Monitoring
 Performance & Load Testing
 Incident Response & Management
-AI Investigations
 What’s New
 Grafana Cloud Status
 Solutions

@@ -526,8 +526,7 @@ Data residency
 .
 Fast mode pricing
 Fast mode
-provides up to 2.5x higher output tokens per second at premium pricing. It is available for Claude Fable 5.2, Claude Mythos 5.2, Claude Opus 5.5, and Claude Opus 5.
-Fast mode is in research preview for Claude Opus 5.
+provides up to 2.5x higher output tokens per second at premium pricing. It is available for Claude Fable 5.2, Claude Mythos 5.2, Claude Opus 5.5, and Claude Opus 5. Fast mode is in research preview for Claude Opus 5.
 Fast mode pricing applies across the full context window, including requests over 200k input tokens.
 Fast mode is available on the Claude API (first-party). For Claude Opus 5.5, it is also available on
 Claude Models on Google Cloud (Anthropic managed)
