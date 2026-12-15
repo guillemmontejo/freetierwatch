@@ -1,6 +1,6 @@
 Neon plans - Neon Docs
 Skip to main content
-We ran a software factory for a month and tracked where the tokens went
+Our software factory now runs our growth experiments: funnel checks, A/B tests, flag-gated PRs
 Docs
 Get started
 Concepts

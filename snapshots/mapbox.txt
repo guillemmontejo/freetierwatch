@@ -552,7 +552,7 @@ Maps SDK for Android pricing guide >
 Maps SDK for Android pricing guide (offline) >
 The Mobile Map SDKs power the most compelling map experiences for Android and iOS with dynamic rendering capabilities, powerful map controls and a modern developer experience.
 Monthly active users
-A single request for polygon or line features that show areas that are reachable within a specified amount of time from a location.
+A user of Mapbox services within your app during your month-long billing period. A user counts as soon as they view a map or otherwise use Maps SDK functionality.
 Detailed pricing
 Maps SDKs for Mobile: monthly active user pricing
 Monthly active users
@@ -716,7 +716,7 @@ Docs
 Japan Weather Layers pricing guide >
 Japan weather layers are weather tilesets covering Japan and the immediate surroundings, sourced from the Japan Meteorological Agency (JMA). The tilesets are served as raster or vector tiles.
 Monthly tile requests
-A single tile request from a raster tileset like Mapbox Satellite or another Mapbox-hosted raster tileset. This is typically one of a series of requests used to make slippy maps.
+A single tile request from a Japan Weather Layers tileset, served as vector or raster-array tiles.
 Detailed pricing
 Japan Weather Layers: monthly tile request pricing
 Monthly tile requests
@@ -731,10 +731,10 @@ $0.20
 Contact sales for discount
 Indoor Map Tiles
 Docs
-View pricing guide >
+View documentation >
 Indoor map tiles is a curated tileset of global airport floor plans with detailed terminal footprints, gates, security checkpoints, retail locations, lounges and more. Developers can use the tileset in the turnkey indoor airport solution available in the Mapbox Standard basemap, or use it to build their own indoor airport experiences.
 Monthly tile requests
-A single tile request from a raster tileset like Mapbox Satellite or another Mapbox-hosted raster tileset. This is typically one of a series of requests used to make slippy maps.
+A single tile request from the Indoor Map Tiles tileset.
 Detailed pricing
 Indoor Map Tiles: monthly tile request pricing
 Monthly tile requests
@@ -749,11 +749,11 @@ $4.25
 Contact sales for discount
 Mapbox Geofencing
 Docs
-Maps SDK for iOS pricing guide >
-Maps SDK for Android pricing guide >
+Geofencing guide for iOS >
+Geofencing guide for Android >
 Mapbox Geofencing for iOS and Android makes it simpler to configure and manage geofenced areas and monitor when a device enters, exits, or remains within defined boundaries.
 Monthly active users
-A user who uses Mapbox services within your web application during your month-long billing period.
+A user who uses Mapbox services within your application during your month-long billing period.
 Detailed pricing
 Mapbox Geofencing: monthly active user pricing
 Monthly active users

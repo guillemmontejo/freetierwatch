@@ -13,6 +13,8 @@ More
 Website
 Tasks
 HuggingChat
+Container Repos
+Kernels
 Collections
 Languages
 Organizations
