@@ -103,6 +103,7 @@ Text to Image
 Text to Video
 Speech to Text
 Text to Speech
+Decision Models
 Other Tasks
 Integrations
 Overview

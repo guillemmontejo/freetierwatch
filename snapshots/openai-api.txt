@@ -133,6 +133,7 @@ Amazon Bedrock
 Google Cloud
 Resources
 Changelog
+Tokenizer
 Deprecations
 Supported countries
 OpenAI Crawlers
@@ -394,6 +395,7 @@ Test and publish
 Connect and test your plugin
 Submit and publish
 Submit desktop-only plugins
+Plugin analytics
 Submission error reference
 Conversion specs
 Restaurant reservation spec
@@ -957,12 +959,14 @@ completion windows. The API counts input tokens at submission. Once a batch job 
 soonest
 window use the regular request and token limits.
 Other important things worth noting:
-Rate limits are defined at the
-organization level
-and at the project level, not user level.
-Rate limits vary by the
+Model rate limits apply to
+organizations
+and projects. Limits vary by
 model
-being used.
+.
+Requests to the
+Costs API
+from the same network can share a rate limit across organizations.
 For long context models like GPT-5.5, there is a separate rate limit for long context requests. You can view these rate limits in
 developer console
 .
@@ -1560,9 +1564,9 @@ Retry a request only if the failure is temporary. For a valid
 Retry-After
 header, wait at least the specified time. Otherwise, increase the delay exponentially and add a small random delay (jitter) so workers don’t all retry at once.
 Limit both the number of attempts and the total elapsed time. SDK support for long server delays varies by version. If the server delay exceeds your budget, defer the work. The SDK can return the original error when it can’t wait that long. A per-attempt timeout doesn’t bound the whole operation. Stop when the caller cancels or its deadline expires.
-For sustained traffic,
-pace requests across workers
-or use the
+Pace requests across workers so their combined usage stays within your
+request and token limits
+. Use the
 Batch API
 for work that can wait.
 Match the output token limit to your expected response size

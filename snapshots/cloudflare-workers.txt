@@ -22,7 +22,7 @@ Platform
 Limits
 Limits
 Last updated
-Nov 25, 2026
+Dec 15, 2026
 |
 Copy as Markdown
 |
@@ -114,11 +114,24 @@ Static Asset
 file size
 25 MiB
 25 MiB
-Need a higher limit?
-To request an adjustment to a limit, complete the
-Limit Increase Request Form
+For some Workers limits, the dashboard prompts you to upgrade from Workers Free to Workers Paid.
+Request a limit increase
+Open
+Limits in the Cloudflare dashboard
 ↗︎
-. If the limit can be increased, Cloudflare will contact you with next steps.
+. To find it from your account, go to
+Settings
+>
+Limits
+under
+Manage account
+.
+Select
+Request increase
+, then choose the product and limit. If the product is listed but the limit is missing, select
+Other
+and describe the limit.
+If Cloudflare can increase the limit, we will contact you with next steps.
 Request and response limits
 Limit
 Value
@@ -565,11 +578,23 @@ npx wrangler@latest versions upload
 startup_time_ms
 in the output.
 To reduce startup time, avoid expensive work in global scope. Move initialization logic into your handler or to build time. For example, generating or consuming a large schema at the top level is a common cause of exceeding this limit.
-Need a higher limit?
-To request an adjustment to a limit, complete the
-Limit Increase Request Form
+Request a limit increase
+Open
+Limits in the Cloudflare dashboard
 ↗︎
-. If the limit can be increased, Cloudflare will contact you with next steps.
+. To find it from your account, go to
+Settings
+>
+Limits
+under
+Manage account
+.
+Select
+Request increase
+, then choose the product and limit. If the product is listed but the limit is missing, select
+Other
+and describe the limit.
+If Cloudflare can increase the limit, we will contact you with next steps.
 Number of Workers
 Limit
 Workers Free

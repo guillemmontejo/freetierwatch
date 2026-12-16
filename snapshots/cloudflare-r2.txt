@@ -20,7 +20,7 @@ R2
 Pricing
 Pricing
 Last updated
-Dec 8, 2026
+Dec 15, 2026
 |
 Copy as Markdown
 |
@@ -199,8 +199,9 @@ If your workload needs faster throughput for data ingestion or delivery, high-ba
 Reserved bandwidth:
 Guaranteed bandwidth through dedicated network links, reserved for your usage. Dedicated network links are available in increments of 100 Gbps.
 Higher bandwidth limit:
-A higher R2 bandwidth limit across locations in Cloudflare's shared network.
-To learn more, contact the
+Request a higher R2 bandwidth limit
+across locations in Cloudflare's shared network.
+For reserved bandwidth, contact the
 Cloudflare Sales team
 ↗︎
 or your account team.

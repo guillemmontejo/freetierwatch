@@ -14,6 +14,7 @@ AI Gateway
 Lakebase Search
 Platform
 Manage & operate
+Monitoring & observability
 Resilience & architecture
 Security & compliance
 Plans & billing
@@ -35,6 +36,7 @@ Roadmap
 RSS feeds
 Starter code
 Examples repo
+More
 Search...
 ⌘K
 Ask AI

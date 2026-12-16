@@ -2521,41 +2521,6 @@ api-vade-apply-trial-credits
 10
 60
 owner
-Vade automations creation requests per minute.
-api-vade-automations-create
-30
-60
-owner
-Vade automations list requests per minute.
-api-vade-automations-list
-250
-60
-owner
-Vade automations retrieval requests per minute.
-api-vade-automations-get
-250
-60
-owner
-Vade automations update requests per minute.
-api-vade-automations-update
-60
-60
-owner
-Vade automations deletion requests per minute.
-api-vade-automations-delete
-30
-60
-owner
-Vade automation manual trigger requests per minute.
-api-vade-automations-trigger
-30
-60
-owner
-Vade automation runs retrieval requests per minute.
-api-vade-automations-runs
-250
-60
-owner
 Manual AI code review requests per minute.
 api-vade-request-review
 30
@@ -2648,9 +2613,7 @@ AI Gateway
 Sandbox
 Workflows
 Connect
-New
 Passport
-New
 eve
 New
 Core Platform
