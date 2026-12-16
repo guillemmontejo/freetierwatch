@@ -938,6 +938,16 @@ Start from existing
 Start from scratch
 Start from Worker
 Workers Sites configuration
+Federated credentials (OIDC)
+Beta
+Overview
+AWS
+Google Cloud
+Anthropic
+OpenAI
+OIDC tokens
+Custom provider gateways
+Reference and security
 Bindings ↗︎
 Cloudflare Access
 Compatibility dates
@@ -1000,11 +1010,15 @@ Dispatcher (Workers for Platforms) ↗︎
 Durable Objects ↗︎
 Dynamic Worker Loaders
 Environment Variables ↗︎
+Federated credentials ↗︎
+Beta
 Hyperdrive ↗︎
 Images ↗︎
 KV ↗︎
 Media Transformations ↗︎
 mTLS
+OIDC tokens ↗︎
+Beta
 Queues ↗︎
 R2 ↗︎
 Rate Limiting

@@ -1026,6 +1026,7 @@ Docs
 Changelog
 Support
 Community Guides
+Example Apps
 FAQs
 PostgreSQL Tutorial
 Startups

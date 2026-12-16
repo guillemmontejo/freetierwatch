@@ -1,5 +1,7 @@
 Why am I hitting API rate limits, and how do I increase them? | Mistral Help Center
-Copyright (c) 2023, Intercom, Inc. (legal@intercom.io) with Reserved Font Name Inter .
+Copyright (c) 2023, Intercom, Inc. (
+legal@intercom.io
+) with Reserved Font Name Inter .
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 Skip to main content
 English
@@ -17,7 +19,7 @@ All Collections
 Help and Troubleshooting
 Why am I hitting API rate limits, and how do I increase them?
 Why am I hitting API rate limits, and how do I increase them?
-Updated this week
+Updated over a week ago
 Rate limits cap how many requests and tokens you can send to the
 Mistral APIs
 . They are set at the

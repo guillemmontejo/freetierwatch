@@ -189,6 +189,7 @@ Unlimited custom dashboards
 Unlimited metric alerts with anomaly detection
 Advanced quota management
 SAML + SCIM support
+BAA for HIPAA workloads
 start trial
 Enterprise
 Custom
@@ -349,6 +350,11 @@ support
 —
 Yes
 Yes
+BAA
+—
+—
+Yes
+Yes
 Technical
 account manager
 —
@@ -375,6 +381,7 @@ Advanced quota
 management
 SAML + SCIM
 support
+BAA
 Technical
 account manager
 Dedicated

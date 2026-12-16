@@ -16,7 +16,6 @@ HuggingChat
 Container Repos
 Kernels
 Collections
-Languages
 Organizations
 Community
 Blog
