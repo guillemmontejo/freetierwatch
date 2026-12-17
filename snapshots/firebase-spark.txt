@@ -367,7 +367,7 @@ No-cost up to 10 GiB/month
 Then
 Google Cloud Internet Data Transfer Rate Premium Tier pricing
 Operation count
-8,300K/day
+8,200/day
 during 3-month trial
 No-cost up to 250K operations per month
 Then $0.90 per million operations
@@ -658,7 +658,7 @@ Network egress
 330 MiB/day
 during 3-month trial
 Operation count
-8,300K/day
+8,200/day
 during 3-month trial
 Cloud SQL for PostgreSQL
 3 month

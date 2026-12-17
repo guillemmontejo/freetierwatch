@@ -1631,7 +1631,7 @@ api-teams-get-git-exclusivity
 120
 60
 user
-Preview Deployment Suffix updates per day.
+Custom Domain Suffix updates per day.
 api-teams-update-preview-deployment-suffix
 10
 86400
@@ -2236,7 +2236,7 @@ billing-invoices-update-web-analytics
 10
 600
 owner
-Preview Deployment Suffix updates per ten minutes.
+Custom Domain Suffix updates per ten minutes.
 billing-invoices-update-preview-deployment-suffix
 10
 600
@@ -2599,7 +2599,7 @@ Sandbox vCPU provisioning ramp for Enterprise plan (vCPUs per minute).
 500
 owner
 Last updated
-September 16, 2026
+December 10, 2026
 Previous
 Spend Management
 Next

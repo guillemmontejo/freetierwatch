@@ -59,10 +59,6 @@ Generative Experiences
 Build conversational solutions with retrieval augmented generation (RAG).
 Generative Experiences
 Build conversational solutions with retrieval augmented generation (RAG).
-Ask AI
-Deliver conversational answers—right from your search bar.
-Ask AI
-Deliver conversational answers—right from your search bar.
 MCP Server
 Search, analyze, or monitor your index within your agentic workflow.
 MCP Server
@@ -798,6 +794,12 @@ Trust Center
 Privacy Policy
 Terms of service
 Acceptable Use Policy
+✕
+Thanks for visiting! 👋 I can help answer any questions about Algolia.
+Hey! 👋 Got questions about pricing or plans?
+Want to skip the form and book some time with our team right now?
+Hey there! Would you like to book a meeting with our sales team now?
+Thanks for visiting! 👋 I can help answer any questions about Algolia.
 Hi there 👋 Need assistance? Allow functional cookies to launch our chat agent.
 Cookie preferences cannot be opened right now.
 Contact us

@@ -68,7 +68,7 @@ Copy page
 View as Markdown
 Set up agent
 Last updated on
-Dec 11, 2026
+Dec 16, 2026
 Neon offers plans to support you at every stage, from your first prototype to production at scale.
 Start for free, then
 pay only for what you use
@@ -979,7 +979,7 @@ For more detailed strategies, see our
 Cost optimization
 guide.
 Do you offer credits for startups?
-Yes, venture-backed startups may apply for the Neon Startup Program. Learn more:
+Yes. Self-funded and venture-backed startups can apply for the Databricks Startup Program, which gives credits for Neon and Databricks. Startup Program credits cover paid-plan usage, so upgrade to a paid plan, with a payment method on file, for them to take effect. Learn more:
 Startup Program
 How is storage charged for snapshots?
 Snapshot storage is billed at $0.09/GB-month.

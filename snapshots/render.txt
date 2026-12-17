@@ -371,6 +371,7 @@ TypeScript SDK
 Python SDK
 CLI commands
 Example workflows
+Deploy a software factory
 TypeScript examples
 Python examples
 Render Postgres
@@ -407,6 +408,7 @@ Private links
 Outbound traffic
 Default IP ranges
 Dedicated IP addresses
+Connection limits
 Outbound bandwidth
 Handling network changes
 Static site config

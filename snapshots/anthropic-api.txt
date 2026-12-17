@@ -53,9 +53,6 @@ Models & pricing
 
 Lifecycle and reference
 Pricing
-
-Copy page
-
 Learn about Anthropic’s pricing structure for models and features
 
 Copy page
