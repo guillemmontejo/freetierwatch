@@ -22,7 +22,7 @@ Platform
 Limits
 Limits
 Last updated
-Dec 15, 2026
+Dec 17, 2026
 |
 Copy as Markdown
 |
@@ -201,14 +201,12 @@ Error 1102
 to the client with the message
 Worker exceeded resource limits
 . In the dashboard, this appears as
-Exceeded CPU Time Limits
-under
+Exceeded CPU limit
+in the
+Errors by outcome
+panel on the
 Metrics
->
-Errors
->
-Invocation Statuses
-. In analytics and Logpush, the invocation outcome is
+tab. In analytics and Logpush, the invocation outcome is
 exceededCpu
 .
 To resolve a CPU time limit error:
@@ -276,14 +274,12 @@ Error 1102
 to the client with the message
 Worker exceeded resource limits
 . In the dashboard, this appears as
-Exceeded Memory
-under
+Exceeded memory limit
+in the
+Errors by outcome
+panel on the
 Metrics
->
-Errors
->
-Invocation Statuses
-. In analytics and Logpush, the invocation outcome is
+tab. In analytics and Logpush, the invocation outcome is
 exceededMemory
 .
 You may also see the runtime error
@@ -320,14 +316,12 @@ Workers & Pages
 Go to
 Workers & Pages
 Select the Worker you want to investigate.
-Under
+Go to
 Metrics
-, select
-Errors
->
-Invocation Statuses
-and examine
-Exceeded Memory
+. In the
+Errors by outcome
+panel, review
+Exceeded memory limit
 .
 Duration
 Duration measures wall-clock time from start to end of a Worker invocation.

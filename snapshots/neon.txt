@@ -1,6 +1,6 @@
 Neon plans - Neon Docs
 Skip to main content
-Our software factory now runs our growth experiments: funnel checks, A/B tests, flag-gated PRs
+Our software factory now runs our product experiments: funnel checks, A/B tests, flag-gated PRs
 Docs
 Get started
 Concepts
@@ -53,7 +53,7 @@ Plans and billing
 Plans
 Agent plan
 Manage billing
-Spending notifications
+Spending limits
 Monitor billing
 Usage and cost calculations
 Cost optimization
@@ -68,7 +68,7 @@ Copy page
 View as Markdown
 Set up agent
 Last updated on
-Dec 16, 2026
+Dec 18, 2026
 Neon offers plans to support you at every stage, from your first prototype to production at scale.
 Start for free, then
 pay only for what you use
@@ -469,14 +469,14 @@ Available only on the
 Scale
 plan.
 Spending notifications
-Get email alerts when your organization&#x27;s monthly Neon charges reach 80% and 100% of a threshold you set, so you can act before the bill grows. Available on the
+Set a monthly spending limit for your organization. Neon emails organization admins at 80% and 100% of the limit and can suspend services when you reach it. Available on the
 Launch
 and
 Scale
 plans.
 See
-Spending notifications
-for how to set a threshold.
+Spending limits
+to set one up.
 Instant restore
 Neon stores a change history to support point-in-time restore (instant restore). PITR storage is charged only for
 root branches

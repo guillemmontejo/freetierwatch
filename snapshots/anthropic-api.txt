@@ -1,62 +1,160 @@
 Pricing - Claude Platform Docs
+Skip to content
+
 Claude Platform Docs
-Messages
-Managed Agents
+
+Build with Claude
+Build
+
+Administration
 Admin
+
 Resources
-
-Best practices
-Models & pricing
-
-SDKs, CLI, and libraries
-Claude API skill
-Release notes
-
+
 API reference
-
-English
-
-
-Console
-Log in
-
+Start here
+Introduction
+Connect to the API
+Products
+Claude models Compare the models and choose one
+Messages API Direct access to the models
+Managed Agents Agents that run on managed infrastructure
+Latest models
+Claude Fable 5.2 For demanding reasoning and long-horizon agentic work
+Claude Opus 5.5 For long-running agentic coding and knowledge work
+Claude Sonnet 5.5 The best combination of speed and intelligence
+Claude Haiku 5.5 For high-volume, latency-sensitive tasks such as classification, extraction, and routing
+Start here
+Administering Claude
+Connect to the Admin API
+Organization
+Admin API
+Workspaces
+User management
+Plugins API
+Claude Tag API
+Organization webhooks (beta)
+User profiles
+Claude Platform OAuth
+Linked billing
+Sign users in with Claude
+Monitoring
+Usage and Cost Analytics API
+Rate Limits API
+Analytics APIs
+Spend Limits API
+Classify cost with project tags
+OpenTelemetry
+Data handling arrangements
+API and data retention
+Microsoft Foundry data handling
+Enterprise Frontier Safeguards
+Data & compliance
+Data residency
+Access Transparency
+Human Review
+Safety Cases
+Encryption keys (CMEK)
+Inference hooks
+Compliance API
+IP allowlisting (beta)
+IP allowlist API
+Overview
+All features
+Release notes
+Pricing
+SDKs
+Python
+TypeScript
+C#
+Go
+Java
+PHP
+Ruby
+Rust (beta)
+Additional tooling
+CLI
+Terraform provider
+Claude API skill
+Using the API
+Overview
+Beta headers
+Errors
+Build
+POST Create a message
+POST Create an agent
+POST Create a session
+Administration
+Compliance API
+Organization
+
 
 Search
 ⌘
 K
 Ctrl
 K
-Models
-Models overview
-Claude Fable 5.2
-Claude Opus 5.5
-Claude Sonnet 5.5
-Claude Haiku 5.5
-Specialized models
-
-Legacy models
-
-Guides
-Choosing a model
-Optimizing for cost and intelligence
-Upgrade between model versions
-Lifecycle and reference
-Model IDs and versioning
-Model deprecations
-Model cards
+
+Log in
+Overview
+Features
+Release notes
 Pricing
+
 API credits for subscribers
-System prompts
-
-Console
-Models & pricing
-
-Lifecycle and reference
+Model cards
+Glossary
+Tooling
+
+CLI
+
+SDKs
+
+Terraform provider
+
+Claude API skill
+Guides and tutorials
+Prompt engineering guides
+Prompting best practices
+Context windows
+Common use cases
+
+Best practices
+Define success and build evaluations
+Optimizing for cost and intelligence
+Reducing latency
+Reduce hallucinations
+Increase output consistency
+Mitigate jailbreaks
+Reduce prompt leak
+API credits for subscribers
+Authentication options
+Using the CLI
+Scripting and automation
+Manage resources as code
+Connect to a Managed Agents session
+Middleware
+Python
+TypeScript
+C#
+Go
+Java
+PHP
+Ruby
+Rust (beta)
+Apple Foundation Models
+OpenAI SDK compatibility
+Authentication
+Operations
+How the provider behaves
+Ticket routing
+Customer support agent
+Content moderation
+Legal summarization
+Commerce agent
+Resources
 Pricing
 Learn about Anthropic’s pricing structure for models and features
-
-Copy page
-
 This page provides detailed pricing information for Anthropic’s models and features. All prices are in USD.
 For the most current pricing information, see the
 Claude pricing
@@ -1311,9 +1409,21 @@ platform.claude.com/spending/billing
 For additional questions about pricing, contact
 support@anthropic.com
 .
+
+Previous
+Release notes
+
+Next
+API credits for subscribers
 Was this page helpful?
 
 
+
+Discuss with Claude
+Open as Markdown
+
+Share page
+Link copied
 Model pricing
 Cloud platform pricing
 Claude Platform on AWS pricing
@@ -1345,8 +1455,6 @@ Are there free tiers or trials?
 How do discounts stack?
 What payment methods are accepted?
 Claude Platform Docs
-
-
 Solutions
 AI agents
 Code modernization
@@ -1360,17 +1468,6 @@ Life sciences
 Partners
 Claude on AWS
 Claude on Google Cloud
-Learn
-Blog
-Courses
-Use cases
-Connectors
-Customer stories
-Engineering at Anthropic
-Events
-Powered by Claude
-Service partners
-Startups program
 Company
 Anthropic
 Careers
@@ -1402,5 +1499,4 @@ Responsible disclosure policy
 Terms of service: Commercial
 Terms of service: Consumer
 Usage policy
-
-Console
+Log in

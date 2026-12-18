@@ -19,6 +19,7 @@ Vercel MCP
 AI Integrations
 Deploy & scale
 Deployments
+Vercel CI
 CLI
 Functions
 Delivery Network
@@ -64,6 +65,7 @@ Vercel MCP
 AI Integrations
 Deploy & scale
 Deployments
+Vercel CI
 CLI
 Functions
 Delivery Network

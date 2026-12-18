@@ -720,6 +720,7 @@ Migrate to Flex Clusters
 Client Libraries
 Tools
 Atlas Architecture Center
+Download
 Documentation
 Database
 Atlas Agent Engine
@@ -731,6 +732,7 @@ Management
 Client Libraries
 Tools
 Atlas Architecture Center
+Download
 MongoDB Atlas
 Overview
 Database Editions
