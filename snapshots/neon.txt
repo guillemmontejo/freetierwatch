@@ -1,6 +1,6 @@
 Neon plans - Neon Docs
 Skip to main content
-Our software factory now runs our product experiments: funnel checks, A/B tests, flag-gated PRs
+Just launched: set up spending limits for your organizations
 Docs
 Get started
 Concepts

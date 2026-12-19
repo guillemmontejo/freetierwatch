@@ -678,6 +678,11 @@ api-projects-protection-bypass-patch
 100
 60
 owner
+Project trusted sources updates per minute.
+api-projects-trusted-sources-patch
+100
+60
+owner
 Listing Deployment Protection Exceptions per minute
 api-projects-deployment-protection-exceptions-list
 250
@@ -1381,6 +1386,11 @@ owner
 Deploy hook triggers per hour.
 api-deploy-hook-trigger
 60
+3600
+owner
+Deploy hook triggers per hour for paid teams.
+api-deploy-hook-trigger-metered
+450
 3600
 owner
 Uploads per day (Free).
@@ -2624,6 +2634,7 @@ Vercel CI
 New
 Fluid Compute
 Content Delivery
+Vercel Blob
 Observability
 Security
 Platform Security

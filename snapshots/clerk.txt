@@ -98,7 +98,7 @@ Priority support
 Application and Admin Logs
 30 day retention
 Protect
-Advanced protections
+Advanced and custom protections
 Enterprise
 Custom
 Only billed annually
@@ -148,8 +148,11 @@ Unlimited members per Organization
 Verified Domains & Automatic Invitations
 Custom Roles & Rolesets
 Protect
+Beta
 Fraud and abuse protection, built into every sign-up and sign-in.
 Start now
+*
+While this is in beta, we&#x27;re not charging for usage.
 Included
 Free in all plans
 Brute force prevention
@@ -160,6 +163,8 @@ Business plan
 Included in Business
 Advanced protections
 Rate limits, network-type blocks, country restrictions, and more
+Custom protections
+App-specific conditions and actions
 :host{display:inline-block;direction:ltr;white-space:nowrap;line-height:var(--number-flow-char-height, 1em) !important}span{display:inline-block}:host([data-will-change]) span{will-change:transform}.number,.digit{padding:calc(var(--number-flow-mask-height, 0.25em) / 2) 0}.symbol{white-space:pre}
 0
 0
@@ -498,6 +503,11 @@ Included
 Included
 Advanced protections
 Stronger protections for applications under frequent attack, such as rate limits, network-type blocks, country restrictions, and more.
+Not included
+Not included
+Included
+Custom protections
+App-specific conditions and actions.
 Not included
 Not included
 Included

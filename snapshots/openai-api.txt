@@ -181,6 +181,10 @@ Overview
 Quickstart
 Architecture
 Configuring Agents
+Prebuilt agents
+Code review agent
+CI diagnosis agent
+Security review agent
 Sessions
 Run and continue sessions
 Events and items
@@ -1417,6 +1421,7 @@ Reduce the request rate.
 throw
 error;
 }
+Python
 import sys
 from openai import OpenAI, RateLimitError
 client = OpenAI(max_retries=1)
@@ -1434,6 +1439,7 @@ elif error.code in ( rate_limit_exceeded , slow_down ):
 print( Reduce the request rate. , file=sys.stderr)
 raise
 print(response.output_text)
+Go
 package main
 import (
 context
@@ -1475,6 +1481,7 @@ log.Fatal(err)
 }
 fmt.Println(response.OutputText())
 }
+Java
 import com.openai.client.okhttp.OpenAIOkHttpClient;
 import com.openai.errors.RateLimitException;
 import com.openai.models.Reasoning;
@@ -1503,6 +1510,7 @@ case rate_limit_exceeded , slow_down -> System.err.println( Reduce the request r
 }
 throw error;
 }
+C#
 using System.ClientModel;
 using System.ClientModel.Primitives;
 using System.Text.Json.Nodes;
@@ -1537,6 +1545,7 @@ break;
 }
 throw;
 }
+Ruby
 require openai
 client = OpenAI::Client.new(max_retries: 1)
 begin
