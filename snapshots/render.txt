@@ -84,7 +84,6 @@ Managed TLS certificates
 Service previews
 Log streams
 Rollbacks
-(only to the two most recent previous deploys)
 Most limitations below are specific to web services on the Free compute plan.
 Spinning down on idle
 Render
