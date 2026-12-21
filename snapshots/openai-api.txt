@@ -1573,6 +1573,10 @@ header, wait at least the specified time. Otherwise, increase the delay exponent
 Limit both the number of attempts and the total elapsed time. SDK support for long server delays varies by version. If the server delay exceeds your budget, defer the work. The SDK can return the original error when it can’t wait that long. A per-attempt timeout doesn’t bound the whole operation. Stop when the caller cancels or its deadline expires.
 Pace requests across workers so their combined usage stays within your
 request and token limits
+. For workers sharing one queue in a single process, try the offline Python examples for
+Responses
+or
+Embeddings
 . Use the
 Batch API
 for work that can wait.

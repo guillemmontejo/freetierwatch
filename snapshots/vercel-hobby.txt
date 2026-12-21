@@ -105,7 +105,6 @@ Getting started
 Fundamentals
 Frameworks
 Migrate to Vercel
-Incremental Migration
 Production Checklist
 Agent Checklist
 Build AI apps
