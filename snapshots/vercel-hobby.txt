@@ -1,22 +1,18 @@
-Limits
-Skip to content
+Limits | Vercel Documentation
 Copy Wordmark
 Copy Logo
 Download Brand Assets
 Brand Guidelines
-Docs
 Build
 Build with AI
 AI Gateway
 AI SDK
 Sandbox
-Container Registry
 Workflow
 Vercel Agent
 v0
 ↗
 Vercel MCP
-AI Integrations
 Deploy & scale
 Deployments
 Vercel CI
@@ -25,7 +21,6 @@ Functions
 Delivery Network
 Storage
 Integrations
-Microfrontends
 Domains
 Operate & protect
 Firewall
@@ -33,7 +28,6 @@ Observability
 Feature Flags
 Toolbar
 Bot Management
-BotID
 Deployment Protection
 Compliance
 Learn
@@ -48,6 +42,8 @@ Knowledge Base
 APIs & SDKs
 Templates
 Getting Started
+Search…
+⌘K
 Ask AI
 Log In
 Sign Up
@@ -56,13 +52,11 @@ Build with AI
 AI Gateway
 AI SDK
 Sandbox
-Container Registry
 Workflow
 Vercel Agent
 v0
 ↗
 Vercel MCP
-AI Integrations
 Deploy & scale
 Deployments
 Vercel CI
@@ -71,7 +65,6 @@ Functions
 Delivery Network
 Storage
 Integrations
-Microfrontends
 Domains
 Operate & protect
 Firewall
@@ -79,7 +72,6 @@ Observability
 Feature Flags
 Toolbar
 Bot Management
-BotID
 Deployment Protection
 Compliance
 Learn
@@ -97,9 +89,6 @@ Getting Started
 Ask AI
 Sign Up
 Log In
-Search
-Docs
-⌘ K
 Start
 Getting started
 Fundamentals
@@ -133,11 +122,10 @@ Ship and scale
 Projects
 Git
 Drop
-new
 CLI
 Monorepos
+Vercel CI
 Builds
-CI
 Deployments
 Domains
 Vercel for Platforms
@@ -146,6 +134,7 @@ CDN
 Microfrontends
 Storage
 Integrations
+Public Beta
 Vercel Agent
 Services
 Observe and improve
@@ -163,7 +152,6 @@ BotID
 Deployment Protection
 Key Management
 Passport
-new
 Identity & Access
 Networking
 Security & Compliance
@@ -177,7 +165,6 @@ Support Center
 Reference
 Project Configuration
 REST API
-Vercel SDK
 Build Output API
 Webhooks
 Marketplace APIs
@@ -187,43 +174,11 @@ Glossary
 Limits
 Overview
 Fair Use Guidelines
-On this page
-Request a limit increase
-General limits
-Pro trial limits
-Routes created per deployment
-Build time per deployment
-Build container resources
-Static file uploads
-Build cache maximum size
-Observability Plus
-Logs
-Environment variables
-Domains
-Files
-Proxied request timeout
-Web Analytics
-Speed Insights
-Cron Jobs
-Vercel Workflows limits
-Vercel Functions
-Connecting a project to a Git repository
-Reserved variables
-Rate limits
-Rate limit headers
-Rate limit examples
-Domain deletion
-Team deletion
-Username change
-Builds per hour (Hobby)
-Deployments per day (Hobby)
-Deploy hook triggers
-Dynamic quotas
-Copy page
-Copy page
+Menu
+Ask AI about this page
 Limits
-Copy page
-Copy page
+Copy for LLM
+View Markdown
 Request a limit increase
 You can raise many of the limits on this page. The process depends on your plan:
 Enterprise
@@ -577,6 +532,7 @@ every
 seconds (1 hour). Should you hit the rate limit, you will need to wait another hour before you can build a deployment again. This corresponds to the
 api-deployments-free-per-hour
 limit in the table below.
+Note
 Using Next.js or any similar framework to build your deployment is classed as
 a build. Each Vercel Function is also classed as a build. Hosting static files
 such as an index.html file is not classed as a build.
@@ -2609,15 +2565,45 @@ Sandbox vCPU provisioning ramp for Enterprise plan (vCPUs per minute).
 5000
 500
 owner
-Last updated
-December 10, 2026
 Previous
 Spend Management
 Next
 Fair Use Guidelines
-Was this helpful?
-supported.
-Send
+On this page
+Request a limit increase
+General limits
+Pro trial limits
+Routes created per deployment
+Build time per deployment
+Build container resources
+Static file uploads
+Build cache maximum size
+Observability Plus
+Logs
+Environment variables
+Domains
+Files
+Proxied request timeout
+Web Analytics
+Speed Insights
+Cron Jobs
+Vercel Workflows limits
+Vercel Functions
+Connecting a project to a Git repository
+Reserved variables
+Rate limits
+Rate limit headers
+Rate limit examples
+Domain deletion
+Team deletion
+Username change
+Builds per hour (Hobby)
+Deployments per day (Hobby)
+Deploy hook triggers
+Dynamic quotas
+Ask AI about this page
+Install Vercel Plugin
+Give feedback
 Agent Stack
 AI SDK
 AI Gateway
@@ -2715,3 +2701,8 @@ X
 LinkedIn
 YouTube
 Instagram
+Loading status…
+Select a display theme:
+system
+light
+dark

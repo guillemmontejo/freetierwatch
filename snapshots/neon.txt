@@ -1,6 +1,6 @@
 Neon plans - Neon Docs
 Skip to main content
-Just launched: set up spending limits for your organizations
+Neon Functions now supports Python - run FastAPI, Django, and pandas next to your data
 Docs
 Get started
 Concepts
@@ -942,7 +942,9 @@ pg_dump
 Billing
 >
 Change plan
-in the Neon Console). Launch has no minimum monthly fee and invoices under $0.50 are not collected, so if you only restore access or export your data and then downgrade, the round trip usually costs nothing. When you downgrade back to Free, the plan change resets the Free plan&#x27;s monthly compute and network transfer allowances. If you plan to export your data, do it before you downgrade, because
+in the Neon Console). If the project is in a Vercel-managed organization, you change the plan in Vercel and pay through your Vercel invoice instead. See
+Managing & billing
+. In a Neon-managed organization, Launch has no minimum monthly fee and invoices under $0.50 are not collected, so if you only restore access or export your data and then downgrade, the round trip usually costs nothing. When you downgrade back to Free, the plan change resets the Free plan&#x27;s monthly compute and network transfer allowances. If you plan to export your data, do it before you downgrade, because
 pg_dump
 counts toward network transfer. If you ran out of network transfer, check what&#x27;s using it so the project doesn&#x27;t hit the limit again. See
 Reduce network transfer costs
@@ -957,6 +959,13 @@ and select
 Change plan
 . After an upgrade, a compute picks up the new plan limits (such as maximum compute size) the next time it restarts. Before you downgrade, remove any projects, branches, or data that exceed the new plan&#x27;s allowances. See
 Change your plan
+.
+In a Vercel-managed organization, Vercel manages your Neon subscription, so you change the plan in Vercel. On the
+Billing
+page, click
+Manage Neon subscription
+to open the integration in Vercel. See
+Managing & billing
 .
 Do you charge for idle computes?
 If scale-to-zero is enabled, no. Computes that are suspended do not accrue CU-hours.
