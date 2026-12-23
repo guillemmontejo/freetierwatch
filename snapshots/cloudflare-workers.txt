@@ -174,7 +174,15 @@ Maximum Upload Size
 for your domain does not increase this limit. Refer to the product limits for upload guidance and how to request an increase.
 Cloudflare does not enforce response body size limits.
 CDN cache limits
-apply: 512 MB for Free, Pro, and Business plans, and 5 GB for Enterprise.
+apply: 512 MB for Free, Pro, and Business plans, and 5 GB for Enterprise. On Enterprise, requests that use
+Origin Range Requests
+have a default limit of 200 GB. To turn on Origin Range Requests for a
+fetch()
+request, set
+cf.originRangeRequests
+to
+"on"
+or use a Cache Rule.
 CPU time
 CPU time measures how long the CPU spends executing your Worker code. Waiting on network requests (such as
 fetch()

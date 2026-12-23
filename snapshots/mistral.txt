@@ -19,7 +19,7 @@ All Collections
 Help and Troubleshooting
 Why am I hitting API rate limits, and how do I increase them?
 Why am I hitting API rate limits, and how do I increase them?
-Updated over a week ago
+Updated over 2 weeks ago
 Rate limits cap how many requests and tokens you can send to the
 Mistral APIs
 . They are set at the

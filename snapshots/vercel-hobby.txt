@@ -179,6 +179,7 @@ Ask AI about this page
 Limits
 Copy for LLM
 View Markdown
+Ask AI about this page
 Request a limit increase
 You can raise many of the limits on this page. The process depends on your plan:
 Enterprise
@@ -2620,6 +2621,7 @@ New
 Fluid Compute
 Content Delivery
 Vercel Blob
+Global Config
 Observability
 Security
 Platform Security

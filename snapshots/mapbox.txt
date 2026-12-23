@@ -899,7 +899,7 @@ The above price list applies to customers who sign up at
 https://account.mapbox.com/auth/signup
 and use the service on a pay-as-you-go basis. These transactions fall under the Japanese consumption tax reverse charge mechanism (RCM). If your company is a Japanese corporation, your company that received the service listed above will be obliged to pay consumption tax to Japanese tax authorities. Please check with your local tax office to see if you are subject to the RCM.
 Have any questions?
-Learn more about our invoices and billing or talk to one of our experts
+Learn more about our invoices and billing or talk to one of our experts.
 Learn how we price
 Contact us
 Contact sales
