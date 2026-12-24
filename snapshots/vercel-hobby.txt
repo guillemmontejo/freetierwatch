@@ -2566,6 +2566,8 @@ Sandbox vCPU provisioning ramp for Enterprise plan (vCPUs per minute).
 5000
 500
 owner
+Last updated
+December 10, 2026
 Previous
 Spend Management
 Next

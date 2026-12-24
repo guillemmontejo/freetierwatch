@@ -1,6 +1,6 @@
 Neon plans - Neon Docs
 Skip to main content
-Neon Functions now supports Python - run FastAPI, Django, and pandas next to your data
+Neon Realtime now supports query-driven sync: build live views over large datasets without loading it all upfront
 Docs
 Get started
 Concepts
@@ -69,7 +69,7 @@ Copy page
 View as Markdown
 Set up agent
 Last updated on
-Dec 19, 2026
+Dec 23, 2026
 Neon offers plans to support you at every stage, from your first prototype to production at scale.
 Start for free, then
 pay only for what you use
@@ -149,6 +149,10 @@ Metrics/logs export
 Not available
 Not available
 ✅
+Logs
+Free during beta
+Free during beta
+Free during beta
 Spending notifications
 Not available
 ✅
@@ -473,6 +477,12 @@ OTel-compatible platform
 Available only on the
 Scale
 plan.
+Logs
+The
+Logs page
+and the telemetry data behind it, including
+Postgres logs
+, are free during the beta on every plan. Neon plans to charge for telemetry data after the beta and will announce pricing before charges start. Neon keeps the last 30 days of logs.
 Spending notifications
 Set a monthly spending limit for your organization. Neon emails organization admins at 80% and 100% of the limit and can suspend services when you reach it. Available on the
 Launch

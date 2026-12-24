@@ -6,8 +6,8 @@ Docs
 Changelog
 Search
 Ask AI
-Sign in
 Get started
+Sign in
 Deploy for Free
 Preview the Render platform with free web services and datastores.
 Copy page
@@ -344,8 +344,8 @@ Limits & pricing
 How to…
 Create & configure sandboxes
 Execute commands
-Upload & download files
-Manage snapshots
+Transfer & manage files
+Capture & restore snapshots
 Broker credentials
 Mount a shared filesystem
 Alpha
@@ -370,7 +370,6 @@ TypeScript SDK
 Python SDK
 CLI commands
 Example workflows
-Deploy a software factory
 TypeScript examples
 Python examples
 Render Postgres
