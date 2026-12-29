@@ -1,12 +1,6 @@
 Pricing | Sentry
--->
 Skip to content
 Get started
-, so tab order runs trigger →
-its links → next trigger. Hovering either keeps that item active. A
-trigger with a panel is a button and never navigates, even when its entry
-has an href; its links live in the panel.
--->
 Platform
 Platform
 Products
