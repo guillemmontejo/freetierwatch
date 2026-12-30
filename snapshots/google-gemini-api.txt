@@ -102,8 +102,8 @@ Grounding with Google Search*
 Not available
 </td>
 <td>
-5,000 free search requests per month (shared across all Gemini 3 and newer models),
-then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+5,000 free search queries per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API requests per day).
 </td>
 </tr>
 <tr>
@@ -133,7 +133,8 @@ Not available
 </table>
 * A customer-submitted request to Gemini may result in one or
 more queries to Google Search. You will be charged for each individual search
-query performed.
+query performed. See [Counting billed search
+queries](/docs/google-search#counting-billed-search-queries).
 Batch
 <table>
 <thead>
@@ -318,8 +319,8 @@ Grounding with Google Search*
 Not available
 </td>
 <td>
-5,000 free search requests per month (shared across all Gemini 3 and newer models),
-then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+5,000 free search queries per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API requests per day).
 </td>
 </tr>
 <tr>
@@ -349,7 +350,8 @@ Not available
 </table>
 * A customer-submitted request to Gemini may result in one or
 more queries to Google Search. You will be charged for each individual search
-query performed.
+query performed. See [Counting billed search
+queries](/docs/google-search#counting-billed-search-queries).
 Contributor
 > **Note:**
 >
@@ -488,8 +490,8 @@ Grounding with Google Search*
 Not available
 </td>
 <td>
-5,000 free search requests per month (shared across all Gemini 3 and newer models),
-then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+5,000 free search queries per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API requests per day).
 </td>
 </tr>
 <tr>
@@ -519,7 +521,8 @@ Not available
 </table>
 * A customer-submitted request to Gemini may result in one or
 more queries to Google Search. You will be charged for each individual search
-query performed.
+query performed. See [Counting billed search
+queries](/docs/google-search#counting-billed-search-queries).
 Batch
 <table>
 <thead>
@@ -704,8 +707,8 @@ Grounding with Google Search*
 Not available
 </td>
 <td>
-5,000 free search requests per month (shared across all Gemini 3 and newer models),
-then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+5,000 free search queries per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API requests per day).
 </td>
 </tr>
 <tr>
@@ -735,7 +738,8 @@ Not available
 </table>
 * A customer-submitted request to Gemini may result in one or
 more queries to Google Search. You will be charged for each individual search
-query performed.
+query performed. See [Counting billed search
+queries](/docs/google-search#counting-billed-search-queries).
 Contributor
 > **Note:**
 >
@@ -875,8 +879,8 @@ Grounding with Google Search*
 Not available
 </td>
 <td>
-5,000 free search requests per month (shared across all Gemini 3 and newer models),
-then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+5,000 free search queries per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API requests per day).
 </td>
 </tr>
 <tr>
@@ -906,7 +910,8 @@ Used to improve our products
 </table>
 * A customer-submitted request to Gemini may result in one or
 more queries to Google Search. You will be charged for each individual search
-query performed.
+query performed. See [Counting billed search
+queries](/docs/google-search#counting-billed-search-queries).
 Batch
 <table>
 <thead>
@@ -1091,8 +1096,8 @@ Grounding with Google Search*
 Not available
 </td>
 <td>
-5,000 free search requests per month (shared across all Gemini 3 and newer models),
-then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+5,000 free search queries per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API requests per day).
 </td>
 </tr>
 <tr>
@@ -1122,7 +1127,8 @@ Used to improve our products
 </table>
 * A customer-submitted request to Gemini may result in one or
 more queries to Google Search. You will be charged for each individual search
-query performed.
+query performed. See [Counting billed search
+queries](/docs/google-search#counting-billed-search-queries).
 ## Gemini Hydrogen {#gemini-4-hydrogen}
 *[`gemini-4-hydrogen`](/docs/models/gemini-4-hydrogen)*
 [Try it in Google AI Studio](https://aistudio.google.com/prompts/new_chat?model=gemini-4-hydrogen)
@@ -1190,8 +1196,8 @@ Grounding with Google Search*
 Not available
 </td>
 <td>
-5,000 free search requests per month (shared across all Gemini 3 and newer models),
-then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+5,000 free search queries per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API requests per day).
 </td>
 </tr>
 <tr>
@@ -1221,7 +1227,8 @@ Used to improve our products
 </table>
 * A customer-submitted request to Gemini may result in one or
 more queries to Google Search. You will be charged for each individual search
-query performed.
+query performed. See [Counting billed search
+queries](/docs/google-search#counting-billed-search-queries).
 Batch
 <table>
 <thead>
@@ -1406,8 +1413,8 @@ Grounding with Google Search*
 Not available
 </td>
 <td>
-5,000 free search requests per month (shared across all Gemini 3 and newer models),
-then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+5,000 free search queries per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API requests per day).
 </td>
 </tr>
 <tr>
@@ -1437,7 +1444,8 @@ Used to improve our products
 </table>
 * A customer-submitted request to Gemini may result in one or
 more queries to Google Search. You will be charged for each individual search
-query performed.
+query performed. See [Counting billed search
+queries](/docs/google-search#counting-billed-search-queries).
 ## Gemini Live 1 {#gemini-live-1}
 *[`gemini-live-1`](/docs/models/gemini-live-1)*
 [Try it in Google AI Studio](https://aistudio.google.com/live?model=gemini-live-1)
@@ -1507,8 +1515,8 @@ Grounding with Google Search*
 Supported
 </td>
 <td>
-5,000 free search requests per month (shared across all Gemini 3 and newer models),
-then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+5,000 free search queries per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API requests per day).
 </td>
 </tr>
 <tr>
@@ -1526,7 +1534,8 @@ Used to improve our products
 </table>
 * A customer-submitted request to Gemini may result in one or
 more queries to Google Search. You will be charged for each individual search
-query performed.
+query performed. See [Counting billed search
+queries](/docs/google-search#counting-billed-search-queries).
 ## Gemini Live Duplex 1 {#gemini-live-duplex-1}
 *[`gemini-live-duplex-1`](/docs/models/gemini-live-duplex-1)*
 [Try it in Google AI Studio](https://aistudio.google.com/live?model=gemini-live-duplex-1)
@@ -1616,14 +1625,14 @@ $0.075 per 1M tokens (implicit caching only, 95% discount)
 </tr>
 <tr>
 <td>
-Grounding with Google Search
+Grounding with Google Search**
 </td>
 <td>
 Supported
 </td>
 <td>
-5,000 free search requests per month (shared across all Gemini 3 and newer models),
-then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+5,000 free search queries per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API requests per day).
 </td>
 </tr>
 <tr>
@@ -1643,6 +1652,10 @@ Used to improve our products
 on both the Free and Paid tiers and is not intended for always-on applications.
 See [Rate limits](/docs/rate-limits#gemini-live-duplex-1) for concurrent-session
 limits.
+** A customer-submitted request to Gemini may result in one
+or more queries to Google Search. You will be charged for each individual search
+query performed. See [Counting billed search
+queries](/docs/google-search#counting-billed-search-queries).
 ### How billing works {#duplex-billing}
 `gemini-live-duplex-1` bills on two meters: **session time** for the live
 conversation and **thinking tokens** for background reasoning and tool calls.
@@ -1735,8 +1748,8 @@ Grounding with Google Search*
 Supported
 </td>
 <td>
-5,000 free search requests per month (shared across all Gemini 3 and newer models),
-then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+5,000 free search queries per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API requests per day).
 </td>
 </tr>
 <tr>
@@ -1754,7 +1767,8 @@ Used to improve our products
 </table>
 * A customer-submitted request to Gemini may result in one or
 more queries to Google Search. You will be charged for each individual search
-query performed.
+query performed. See [Counting billed search
+queries](/docs/google-search#counting-billed-search-queries).
 ## Gemini 4 Live Translate {#gemini-4-live-translate}
 *[`gemini-4-live-translate`](/docs/models/gemini-4-live-translate)*
 [Try it in Google AI Studio](https://aistudio.google.com/live?model=gemini-4-live-translate)
@@ -1995,14 +2009,14 @@ $1.00 / 1,000,000 tokens per hour (storage price) starting January 1, 2027.
 </tr>
 <tr>
 <td>
-Grounding with Google Search
+Grounding with Google Search*
 </td>
 <td>
-Not available
+Not available**
 </td>
 <td>
-5,000 free search requests per month (shared across all Gemini 3 and newer models),
-then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+5,000 free search queries per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API requests per day).
 </td>
 </tr>
 <tr>
@@ -2010,7 +2024,7 @@ then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-
 Grounding with Google Maps
 </td>
 <td>
-Not available
+Not available**
 </td>
 <td>
 5,000 requests per month (free, shared across all Gemini 3 and newer models), then $14 / 1,000
@@ -2226,8 +2240,8 @@ Grounding with Google Search*
 Not available**
 </td>
 <td>
-5,000 free search requests per month (shared across all Gemini 3 and newer models),
-then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+5,000 free search queries per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API requests per day).
 </td>
 </tr>
 <tr>
@@ -2257,7 +2271,8 @@ Used to improve our products
 </table>
 * A customer-submitted request to Gemini may result in one or
 more queries to Google Search. You will be charged for each individual search
-query performed.
+query performed. See [Counting billed search
+queries](/docs/google-search#counting-billed-search-queries).
 ** Can be tested in Google AI Studio.
 ## Gemini 3.6 Flash {#gemini-3.6-flash}
 *[`gemini-3.6-flash`](/docs/models/gemini-3.6-flash)*
@@ -2326,8 +2341,8 @@ Grounding with Google Search*
 Not available**
 </td>
 <td>
-5,000 free search requests per month (shared across all Gemini 3 and newer models),
-then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+5,000 free search queries per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API requests per day).
 </td>
 </tr>
 <tr>
@@ -2417,8 +2432,8 @@ Grounding with Google Search*
 Not available**
 </td>
 <td>
-5,000 free search requests per month (shared across all Gemini 3 and newer models),
-then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+5,000 free search queries per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API requests per day).
 </td>
 </tr>
 <tr>
@@ -2508,8 +2523,8 @@ Grounding with Google Search*
 Not available**
 </td>
 <td>
-5,000 free search requests per month (shared across all Gemini 3 and newer models),
-then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+5,000 free search queries per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API requests per day).
 </td>
 </tr>
 <tr>
@@ -2599,8 +2614,8 @@ Grounding with Google Search*
 Not available**
 </td>
 <td>
-5,000 free search requests per month (shared across all Gemini 3 and newer models),
-then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+5,000 free search queries per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API requests per day).
 </td>
 </tr>
 <tr>
@@ -2630,7 +2645,8 @@ Used to improve our products
 </table>
 * A customer-submitted request to Gemini may result in one or
 more queries to Google Search. You will be charged for each individual search
-query performed.
+query performed. See [Counting billed search
+queries](/docs/google-search#counting-billed-search-queries).
 ** Can be tested in Google AI Studio.
 ## Gemini 3.5 Transcribe {#gemini-3.5-transcribe}
 *[`gemini-3.5-transcribe`](/docs/models/gemini-3.5-transcribe)*
@@ -2831,8 +2847,8 @@ Grounding with Google Search*
 Not available**
 </td>
 <td>
-5,000 free search requests per month (shared across all Gemini 3 and newer models),
-then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+5,000 free search queries per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API requests per day).
 </td>
 </tr>
 <tr>
@@ -2862,7 +2878,8 @@ Used to improve our products
 </table>
 * A customer-submitted request to Gemini may result in one or
 more queries to Google Search. You will be charged for each individual search
-query performed.
+query performed. See [Counting billed search
+queries](/docs/google-search#counting-billed-search-queries).
 ** Can be tested in Google AI Studio.
 Batch
 <table>
@@ -2922,8 +2939,8 @@ Grounding with Google Search*
 Not available**
 </td>
 <td>
-5,000 free search requests per month (shared across all Gemini 3 and newer models),
-then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+5,000 free search queries per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API requests per day).
 </td>
 </tr>
 <tr>
@@ -2953,7 +2970,8 @@ Used to improve our products
 </table>
 * A customer-submitted request to Gemini may result in one or
 more queries to Google Search. You will be charged for each individual search
-query performed.
+query performed. See [Counting billed search
+queries](/docs/google-search#counting-billed-search-queries).
 ** Can be tested in Google AI Studio.
 Flex
 <table>
@@ -3013,8 +3031,8 @@ Grounding with Google Search*
 Not available**
 </td>
 <td>
-5,000 free search requests per month (shared across all Gemini 3 and newer models),
-then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+5,000 free search queries per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API requests per day).
 </td>
 </tr>
 <tr>
@@ -3044,7 +3062,8 @@ Used to improve our products
 </table>
 * A customer-submitted request to Gemini may result in one or
 more queries to Google Search. You will be charged for each individual search
-query performed.
+query performed. See [Counting billed search
+queries](/docs/google-search#counting-billed-search-queries).
 ** Can be tested in Google AI Studio.
 Priority
 <table>
@@ -3104,8 +3123,8 @@ Grounding with Google Search*
 Not available**
 </td>
 <td>
-5,000 free search requests per month (shared across all Gemini 3 and newer models),
-then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+5,000 free search queries per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API requests per day).
 </td>
 </tr>
 <tr>
@@ -3135,7 +3154,8 @@ Used to improve our products
 </table>
 * A customer-submitted request to Gemini may result in one or
 more queries to Google Search. You will be charged for each individual search
-query performed.
+query performed. See [Counting billed search
+queries](/docs/google-search#counting-billed-search-queries).
 ** Can be tested in Google AI Studio.
 ## Genie 4 {#genie-4}
 *[`genie-4`](/docs/models/genie-4)*
@@ -3332,8 +3352,8 @@ Grounding with Google Search*
 Supported
 </td>
 <td>
-5,000 free search requests per month (shared across all Gemini 3 and newer models),
-then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+5,000 free search queries per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API requests per day).
 </td>
 </tr>
 <tr>
@@ -3351,7 +3371,8 @@ Used to improve our products
 </table>
 * A customer-submitted request to Gemini may result in one or
 more queries to Google Search. You will be charged for each individual search
-query performed.
+query performed. See [Counting billed search
+queries](/docs/google-search#counting-billed-search-queries).
 ## Gemini 3.5 Live Translate {#gemini-3.5-live-translate-preview}
 *[`gemini-3.5-live-translate-preview`](/docs/models/gemini-3.5-live-translate-preview)*
 [Try it in Google AI Studio](https://aistudio.google.com/live?model=gemini-3.5-live-translate-preview)
@@ -3476,8 +3497,8 @@ Grounding with Google Search*
 Not available**
 </td>
 <td>
-5,000 free search requests per month (shared across all Gemini 3 and newer models),
-then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+5,000 free search queries per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API requests per day).
 </td>
 </tr>
 <tr>
@@ -3565,8 +3586,8 @@ Grounding with Google Search*
 Not available**
 </td>
 <td>
-5,000 free search requests per month (shared across all Gemini 3 and newer models),
-then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+5,000 free search queries per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API requests per day).
 </td>
 </tr>
 <tr>
@@ -3654,8 +3675,8 @@ Grounding with Google Search*
 Not available**
 </td>
 <td>
-5,000 free search requests per month (shared across all Gemini 3 and newer models),
-then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+5,000 free search queries per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API requests per day).
 </td>
 </tr>
 <tr>
@@ -3743,8 +3764,8 @@ Grounding with Google Search*
 Not available**
 </td>
 <td>
-5,000 free search requests per month (shared across all Gemini 3 and newer models),
-then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+5,000 free search queries per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API requests per day).
 </td>
 </tr>
 <tr>
@@ -3774,7 +3795,8 @@ Used to improve our products
 </table>
 * A customer-submitted request to Gemini may result in one or
 more queries to Google Search. You will be charged for each individual search
-query performed.
+query performed. See [Counting billed search
+queries](/docs/google-search#counting-billed-search-queries).
 ** Can be tested in Google AI Studio.
 ## Gemini 3.1 Pro Preview {#gemini-3.1-pro-preview}
 *[`gemini-3.1-pro-preview`](/docs/models/gemini-3.1-pro-preview) and
@@ -3843,8 +3865,8 @@ Grounding with Google Search*
 Not available**
 </td>
 <td>
-5,000 free search requests per month (shared across all Gemini 3 and newer models),
-then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+5,000 free search queries per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API requests per day).
 </td>
 </tr>
 <tr>
@@ -3874,7 +3896,8 @@ Not available
 </table>
 * A customer-submitted request to Gemini may result in one or
 more queries to Google Search. You will be charged for each individual search
-query performed.
+query performed. See [Counting billed search
+queries](/docs/google-search#counting-billed-search-queries).
 ** Can be tested in Google AI Studio.
 Batch
 <table>
@@ -3938,8 +3961,8 @@ Grounding with Google Search*
 Not available**
 </td>
 <td>
-5,000 free search requests per month (shared across all Gemini 3 and newer models),
-then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+5,000 free search queries per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API requests per day).
 </td>
 </tr>
 <tr>
@@ -3969,7 +3992,8 @@ Not available
 </table>
 * A customer-submitted request to Gemini may result in one or
 more queries to Google Search. You will be charged for each individual search
-query performed.
+query performed. See [Counting billed search
+queries](/docs/google-search#counting-billed-search-queries).
 ** Can be tested in Google AI Studio.
 Flex
 <table>
@@ -4033,8 +4057,8 @@ Grounding with Google Search*
 Not available**
 </td>
 <td>
-5,000 free search requests per month (shared across all Gemini 3 and newer models),
-then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+5,000 free search queries per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API requests per day).
 </td>
 </tr>
 <tr>
@@ -4064,7 +4088,8 @@ Not available
 </table>
 * A customer-submitted request to Gemini may result in one or
 more queries to Google Search. You will be charged for each individual search
-query performed.
+query performed. See [Counting billed search
+queries](/docs/google-search#counting-billed-search-queries).
 ** Can be tested in Google AI Studio.
 Priority
 <table>
@@ -4127,8 +4152,8 @@ Grounding with Google Search*
 Not available**
 </td>
 <td>
-5,000 free search requests per month (shared across all Gemini 3 and newer models),
-then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+5,000 free search queries per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API requests per day).
 </td>
 </tr>
 <tr>
@@ -4158,7 +4183,8 @@ Not available
 </table>
 * A customer-submitted request to Gemini may result in one or
 more queries to Google Search. You will be charged for each individual search
-query performed.
+query performed. See [Counting billed search
+queries](/docs/google-search#counting-billed-search-queries).
 ** Can be tested in Google AI Studio.
 ## Gemini Nano Banana 3 🍌 {#gemini-nano-banana-3}
 *[`gemini-nano-banana-3`](/docs/models/gemini-nano-banana-3)*
@@ -4217,8 +4243,8 @@ Grounding with Google Web and Image Search**
 Not available
 </td>
 <td>
-5,000 free search requests per month (shared across all Gemini 3 and newer models),
-then $14 per 1,000 requests for text and image-based grounding (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+5,000 free search queries per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 search queries for text and image-based grounding (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API requests per day).
 </td>
 </tr>
 <tr>
@@ -4304,7 +4330,8 @@ than a separate pricing tier.
 ** A customer-submitted request to Gemini may result in one
 or more queries to Google Search. You will be charged for each individual search
 query performed. Retrieved context (text or images) provided by Grounding with
-Google Search is not charged as input tokens.
+Google Search is not charged as input tokens. See [Counting billed search
+queries](/docs/google-search#counting-billed-search-queries).
 ## Gemini Nano Banana 2.1 🍌 {#gemini-nano-banana-2.1}
 *[`gemini-nano-banana-2.1`](/docs/models/gemini-nano-banana-2.1)*
 [Try it in Google AI Studio](https://aistudio.google.com/prompts/new_chat?model=gemini-nano-banana-2.1)
@@ -4362,8 +4389,8 @@ Grounding with Google Web and Image Search**
 Not available
 </td>
 <td>
-5,000 free search requests per month (shared across all Gemini 3 and newer models),
-then $14 per 1,000 requests for text and image-based grounding (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+5,000 free search queries per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 search queries for text and image-based grounding (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API requests per day).
 </td>
 </tr>
 <tr>
@@ -4443,7 +4470,8 @@ equivalent to $0.113 per image.
 ** A customer-submitted request to Gemini may result in one
 or more queries to Google Search. You will be charged for each individual search
 query performed. Retrieved context (text or images) provided by Grounding with
-Google Search is not charged as input tokens.
+Google Search is not charged as input tokens. See [Counting billed search
+queries](/docs/google-search#counting-billed-search-queries).
 ## Gemini 3.1 Flash Image (Nano Banana 2) 🍌 {#gemini-3.1-flash-image}
 *[`gemini-3.1-flash-image`](/docs/models/gemini-3.1-flash-image)*
 [Try it in Google AI Studio](https://aistudio.google.com/prompts/new_chat?model=gemini-3.1-flash-image)
@@ -4500,8 +4528,8 @@ Grounding with Google Web and Image Search**
 Not available***
 </td>
 <td>
-5,000 free search requests per month (shared across all Gemini 3 and newer models),
-then $14 per 1,000 requests for text and image-based grounding (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+5,000 free search queries per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 search queries for text and image-based grounding (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API requests per day).
 </td>
 </tr>
 <tr>
@@ -4526,7 +4554,8 @@ are equivalent to $0.101 per image. Output images at 4K (4096x4096px) consume
 ** A customer-submitted request to Gemini may result in one
 or more queries to Google Search. You will be charged for each individual search
 query performed. Retrieved context (text or images) provided by Grounding with
-Google Search is not charged as input tokens.
+Google Search is not charged as input tokens. See [Counting billed search
+queries](/docs/google-search#counting-billed-search-queries).
 *** Can be tested in Google AI Studio.
 ## Gemini 3.1 Flash Lite Image (Nano Banana 2 Lite) 🍌 {#gemini-3.1-flash-lite-image}
 *[`gemini-3.1-flash-lite-image`](/docs/models/gemini-3.1-flash-lite-image)*
@@ -5264,8 +5293,8 @@ Grounding with Google Search*
 Not available**
 </td>
 <td>
-5,000 free search requests per month (shared across all Gemini 3 and newer models),
-then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+5,000 free search queries per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API requests per day).
 </td>
 </tr>
 <tr>
@@ -5354,8 +5383,8 @@ Grounding with Google Search*
 Not available**
 </td>
 <td>
-5,000 free search requests per month (shared across all Gemini 3 and newer models),
-then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+5,000 free search queries per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API requests per day).
 </td>
 </tr>
 <tr>
@@ -5444,8 +5473,8 @@ Grounding with Google Search*
 Not available**
 </td>
 <td>
-5,000 free search requests per month (shared across all Gemini 3 and newer models),
-then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+5,000 free search queries per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API requests per day).
 </td>
 </tr>
 <tr>
@@ -5533,8 +5562,8 @@ Grounding with Google Search*
 Not available**
 </td>
 <td>
-5,000 free search requests per month (shared across all Gemini 3 and newer models),
-then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+5,000 free search queries per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API requests per day).
 </td>
 </tr>
 <tr>
@@ -5564,7 +5593,8 @@ Used to improve our products
 </table>
 * A customer-submitted request to Gemini may result in one or
 more queries to Google Search. You will be charged for each individual search
-query performed.
+query performed. See [Counting billed search
+queries](/docs/google-search#counting-billed-search-queries).
 ** Can be tested in Google AI Studio.
 ## Gemini 3 Pro Image (Nano Banana Pro) 🍌 {#gemini-3-pro-image}
 *[`gemini-3-pro-image`](/docs/models/gemini-3-pro-image)*
@@ -5622,8 +5652,8 @@ Grounding with Google Search***
 Not available****
 </td>
 <td>
-5,000 free search requests per month (shared across all Gemini 3 and newer models),
-then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+5,000 free search queries per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API requests per day).
 </td>
 </tr>
 <tr>
@@ -5646,7 +5676,8 @@ tokens and are equivalent to $0.134 per image. Output images up to 4096x4096px
 (4K) consume 2000 tokens and are equivalent to $0.24 per image.
 *** A customer-submitted request to Gemini may result in one
 or more queries to Google Search. You will be charged for each individual search
-query performed.
+query performed. See [Counting billed search
+queries](/docs/google-search#counting-billed-search-queries).
 **** Can be tested in Google AI Studio.
 ## Gemini 2.5 Flash-Lite {#gemini-2.5-flash-lite}
 *[`gemini-2.5-flash-lite`](/docs/models/gemini-2.5-flash-lite)*
@@ -7077,13 +7108,13 @@ $1.00 / 1,000,000 tokens per hour (storage price) starting January 1, 2027.
 </tr>
 <tr>
 <td>
-Grounding with Google Search
+Grounding with Google Search*
 </td>
 <td>
 Not available
 </td>
 <td>
-5,000 free search requests per month (shared across all Gemini 3 and newer models), then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+5,000 free search queries per month (shared across all Gemini 3 and newer models), then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API requests per day).
 </td>
 </tr>
 <tr>
@@ -7155,13 +7186,13 @@ $1.00 / 1,000,000 tokens per hour (storage price) starting January 1, 2027.
 </tr>
 <tr>
 <td>
-Grounding with Google Search
+Grounding with Google Search*
 </td>
 <td>
 Not available
 </td>
 <td>
-5,000 free search requests per month (shared across all Gemini 3 and newer models), then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+5,000 free search queries per month (shared across all Gemini 3 and newer models), then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API requests per day).
 </td>
 </tr>
 <tr>
@@ -7177,6 +7208,10 @@ Used to improve our products
 </tr>
 </tbody>
 </table>
+* A customer-submitted request to Gemini may result in one or
+more queries to Google Search. You will be charged for each individual search
+query performed. See [Counting billed search
+queries](/docs/google-search#counting-billed-search-queries).
 ## Gemini Robotics ER 2 Streaming Preview {#gemini-robotics-er-2-streaming}
 *[`gemini-robotics-er-2-streaming-preview`](/docs/models/gemini-robotics-er-2-streaming-preview)*
 [Try it in Google AI Studio](https://aistudio.google.com?model=gemini-robotics-er-2-streaming-preview)
@@ -7226,13 +7261,13 @@ $10.00 starting January 1, 2027.
 </tr>
 <tr>
 <td>
-Grounding with Google Search
+Grounding with Google Search*
 </td>
 <td>
 Not available
 </td>
 <td>
-5,000 free search requests per month (shared across all Gemini 3 and newer models), then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).
+5,000 free search queries per month (shared across all Gemini 3 and newer models), then $14 per 1,000 search queries (subject to a default [daily cap](/docs/pricing#pricing-for-tools) of 1,500 grounded API requests per day).
 </td>
 </tr>
 <tr>
@@ -7248,6 +7283,10 @@ Used to improve our products
 </tr>
 </tbody>
 </table>
+* A customer-submitted request to Gemini may result in one or
+more queries to Google Search. You will be charged for each individual search
+query performed. See [Counting billed search
+queries](/docs/google-search#counting-billed-search-queries).
 ## [Gemma 4](https://gemma.ai/models/gemma-4/model-card/) {#gemma-4}
 Our lightweight, state-of the art, open model built from the same technology
 that powers our Gemini models.
@@ -7365,7 +7404,7 @@ Paid Tier, per 1M tokens in USD
 <tbody>
 <tr>
 <th>
-[Google Search](/docs/google-search#pricing)
+[Google Search](/docs/google-search#pricing)*
 </th>
 <th>
 500 RPD free (limit shared for Flash and Flash-Lite).
@@ -7376,9 +7415,10 @@ Gemini 2.5 models:
 1,500 RPD free (limit shared for Flash and Flash-Lite).
 Then $35 / 1,000 grounded prompts
 Gemini 3 and newer models:
-5,000 free search requests per month (shared across all Gemini 3 and newer
-models), then $14 per 1,000 requests. (Subject to a default daily cap of
-1,500 requests per day (RPD) per project on the Gemini Developer API.)
+5,000 free search queries per month (shared across all Gemini 3 and newer
+models), then $14 per 1,000 search queries. (Subject to a default daily cap of
+1,500 grounded API requests per day (RPD) per project on the Gemini Developer
+API.)
 </th>
 </tr>
 <tr>
@@ -7476,6 +7516,10 @@ pricing
 </tr>
 </tbody>
 </table>
+* For Gemini 3 and newer models, a customer-submitted request
+to Gemini may result in one or more queries to Google Search. You will be
+charged for each individual search query performed. See [Counting billed search
+queries](/docs/google-search#counting-billed-search-queries).
 ## Pricing for agents {#pricing-for-agents}
 Agent usage costs are calculated based on the underlying token consumption and
 usage of the tools.
@@ -7565,10 +7609,13 @@ page](https://cloud.google.com/products/gemini-enterprise-agent-platform).
 only requests that contain at least one grounding support URL from the web
 in their response are charged for Grounding with Google Search. Costs for
 Gemini always apply. Rate limits are subject to change.
-* **Search Grounding rate limits:** On the Gemini Developer API, Grounding
-with Google Search on Gemini 3 and newer models is subject to a default
-daily rate limit of 1,500 requests per day (RPD) per project across all paid
-tiers, resetting daily at midnight Pacific Time. For high-volume production
-workloads requiring higher daily limits, consider using
+* **Search Grounding rate limits and query billing:** On the Gemini Developer
+API, Grounding with Google Search on Gemini 3 and newer models is billed per
+search query (see [Counting billed search
+queries](/docs/google-search#counting-billed-search-queries)) and is subject
+to a default daily rate limit of 1,500 grounded API requests per day (RPD)
+per project across all paid tiers, resetting daily at midnight Pacific Time.
+For high-volume production workloads requiring higher daily limits, consider
+using
 [Vertex AI](https://cloud.google.com/vertex-ai/generative-ai/docs/grounding/grounding-with-google-search#considerations),
 which provides a default quota of 1,000,000 search queries per day.
