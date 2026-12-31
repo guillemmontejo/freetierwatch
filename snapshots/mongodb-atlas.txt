@@ -1,4 +1,4 @@
-Atlas Free Cluster Limits - Atlas - MongoDB Docs
+Atlas Free Cluster Limitations - Atlas - MongoDB Docs
 For AI agents: a documentation index is available at https://www.mongodb.com/docs/llms.txt — markdown versions of all pages are available by appending .md to any URL path.
 Products
 Platform
@@ -248,107 +248,80 @@ Reference
 /
 Limits
 Atlas
-Free Cluster Limits
+Free Cluster Limitations
 Copy page
+Use this page to check limits and driver requirements for Free clusters. Sections group limits by the product area they affect. Each entry describes a maximum, unsupported feature, fixed setting, or behavior, including any tier-specific exceptions.
 Note
 Free clusters were formerly known as
 M0
 clusters. The Atlas documentation uses the term Free cluster to match the cluster tier&#x27;s name in the Atlas user interface.
-Configuration Limits
-The following table lists the configuration limits of
-Atlas
-Free clusters:
-Configuration Option
-Limit
-Cloud Service Provider and Region
-You can deploy Free clusters only in a subset of regions on
-AWS
-,
-Google Cloud
-, and
-Azure
-. To learn more about supported cloud provider regions for Free clusters, see:
-Amazon Web Services (AWS)
-Google Cloud Platform (GCP)
-Microsoft Azure
-MongoDB Version and Storage Engine
-Atlas
-uses MongoDB 8.0 for Free clusters.
-MongoDB Version Upgrade
-You can&#x27;t upgrade the MongoDB version that Free clusters run.
-Atlas
-upgrades Free clusters to the newest MongoDB version after several patch versions become available for that version. To learn more, see
-MongoDB Versioning.
-Cluster Tier
-You can deploy only one Free cluster per project. However if you have sales contracts with MongoDB, you might be able to deploy more Free clusters per project. To learn more, contact a MongoDB sales representative.
+Workload Capacity
+The following table lists workload capacity limits and related constraints for Free clusters:
+Topic
+Limit or Behavior
 Cluster Memory
 You can&#x27;t configure memory for Free clusters.
+Cluster Tier
+You can deploy only one Free cluster per project. However if you have sales contracts with MongoDB, you might be able to deploy more Free clusters per project. To learn more, contact a MongoDB sales representative.
 Cluster Storage
 You can&#x27;t configure storage size for Free clusters.
-Replication Factor
-Replication Factor is set to
-3 Nodes
-and you can&#x27;t modify it for Free clusters.
-Replica Set Tags
-Free clusters don&#x27;t have pre-defined
-replica set tags.
-Do You Want A Sharded Cluster
-You can&#x27;t deploy a Free cluster as a Sharded Cluster.
-Do You Want To Enable Backup
+Auto-Expand Storage
+Free clusters don&#x27;t provide
+automatically scaling storage.
+Connections
+Free clusters can only have a maximum of 500 connections.
+Database and Collections
+Free clusters can have a maximum of 100 databases and 500 collections total.
+Data Transfer Limits
+Free clusters limit the total data transferred into or out of the cluster in a rolling seven-day period. The rate limits vary by cluster tier as follows:
+Free clusters: 10 GB in and 10 GB out per period
+Atlas
+handles clusters that exceed the rate limit as follows:
+Atlas
+throttles the network speed of the cluster.
+Atlas
+triggers a one second cooldown period before resuming the cluster&#x27;s operations on a given connection. If the queue is greater than the operations per second limit, operations might wait for more than a second in the queue.
+If the amount of transferred data drops below the rate limit threshold,
+Atlas
+resumes processing of the queued data transfers on each connection before processing any new data transfers on that connection.
+Data Storage
+Free clusters limit the maximum total data storage space as follows:
+Free clusters: 0.5 GB
+Data storage space includes the number of bytes of all uncompressed BSON documents stored in all collections, plus the bytes stored in their associated indexes.
+Query Runtime
+The percentage of time that a query is running over any five minute period must remain under 100% on Free clusters.
+Sort in Memory
+Free clusters sort in memory limit is 32 MB.
+Throughput
+Free clusters limit the number of read and write operations per second. The rate limits vary by cluster tier as follows:
+Free clusters: 100 operations per second
+Atlas
+handles clusters that exceed the operations per second rate limit as follows:
+Atlas
+throttles the network speed of the cluster.
+Atlas
+triggers a one second cooldown period before resuming the cluster&#x27;s operations on a given connection. If the queue is greater than the operations per second limit, operations might wait for more than a second in the queue.
+If the number of operations per second drops below the rate limit threshold,
+Atlas
+resumes processing of the queued operations on each connection before processing any new operations on that connection.
+Namespaces and Database Names
+Free cluster namespaces are limited to 95 bytes. Database names are limited to 38 bytes.
+Number of Free Clusters
+You can deploy at most
+one
+Free cluster per
+Atlas
+project. However if you have sales contracts with MongoDB, you might be able to deploy more Free clusters per project. To learn more, contact a MongoDB sales representative.
+Data and Database Operations
+The following table lists data and database operation limits and unsupported features for Free clusters:
+Topic
+Limit or Behavior
+Backups
 Free cluster backups
 are only available as a private preview feature.
 When you enable Free cluster backups,
 Atlas
 takes a daily snapshot and retains up to four snapshots.
-Test Primary Failovers
-You can&#x27;t perform primary failover testing on Free clusters.
-Simulate Regional Outage
-You can&#x27;t perform regional outage testing on Free clusters.
-Database Auditing
-You can&#x27;t configure
-database auditing
-on Free clusters.
-Encryption at Rest using your Key Management
-You can&#x27;t configure
-encryption at Rest using Customer Key
-Management
-on Free clusters.
-Network Peering Connections
-You can&#x27;t configure
-network peering connections
-on Free clusters.
-Private endpoints
-Free clusters don&#x27;t support
-private endpoints.
-Access Tracking
-You can&#x27;t view the database access history for Free clusters.
-Maintenance Windows
-Project-level
-maintenance window
-configuration doesn&#x27;t apply to Free clusters.
-Atlas
-manages maintenance windows for Free clusters automatically.
-Dedicated Nodes for Workload Isolation
-Atlas
-Free clusters don&#x27;t support configuring dedicated
-analytics
-nodes,
-search
-nodes, or other workload-isolation nodes. You can configure dedicated nodes only on
-M10+
-clusters.
-Minimum TLS Protocol Version
-You can&#x27;t
-set the minimum TLS protocol version
-for Free clusters.
-For general guidance on MongoDB version numbering, release types, and upgrade paths, see
-MongoDB Versions and Upgrade Paths.
-Operational Limits
-The following table lists the operational limits of
-Atlas
-Free clusters:
-Operation
-Limits
 Aggregation
 and
 Queries
@@ -374,51 +347,6 @@ stages.
 The
 $$USER_ROLES
 system variable.
-API
-Access
-While you can create a Free cluster using the
-Clusters
-API
-resource, you cannot modify a Free cluster using the
-Clusters
-API
-resource.
-You can create a Free cluster using the
-Clusters
-API
-resource. You can create one Free cluster per project. However if you have sales contracts with MongoDB, you might be able to deploy more Free clusters per project. To learn more, contact a MongoDB sales representative.
-Atlas
-Alerts
-Free clusters have the following alert configuration limits:
-Can only trigger alerts configured with one of the following
-alert conditions:
-Connections
-Logical Size
-Network
-Opscounter
-Organizations with Free clusters are limited to 100 configured alerts per
-Atlas
-project and organization.
-Organizations with Free clusters are limited to 5 notifications per notification method on each alert configuration. For example, if you configure an alert to notify PagerDuty, you can only send to up to 5 PagerDuty accounts.
-Atlas
-Monitoring
-The
-Metrics
-view of a Free cluster displays only the following metrics:
-Connections
-Logical Size
-Network
-Opscounter
-To learn more, see
-Real Time Metrics.
-Authentication
-Free clusters support the following authentication methods only:
-Password (SCRAM-SHA1)
-X.509 Certificates
-AWS IAM
-Auto-Expand Storage
-Free clusters don&#x27;t provide
-automatically scaling storage.
 BSON
 Nested Object Depth
 Free clusters can store documents with a maximum of 50 nested levels.
@@ -433,10 +361,6 @@ change streams
 . You can&#x27;t use commands, such as
 $in
 , in database namespace filters. This limit doesn&#x27;t apply to filtering on collection names in change streams.
-Cluster Persistence
-Atlas
-may deactivate idle Free clusters as per the
-Terms of Service.
 Command Line Tools
 Free clusters and Flex clusters don&#x27;t support the following command line tool options:
 Command Line Tool
@@ -459,17 +383,9 @@ database. If you use the
 option to set the destination database to
 admin
 , the program returns an error.
-Connections
-Free clusters can only have a maximum of 500 connections.
 Cursors
 Free clusters can&#x27;t use the
 noTimeout cursor option.
-Custom Roles
-Changes to
-custom roles
-might take up to 30 seconds to deploy in Free clusters.
-Database and Collections
-Free clusters can have a maximum of 100 databases and 500 collections total.
 Database Commands
 Certain database commands are unsupported or behave differently in a Free cluster. To learn more, see
 Command Limits in Free Clusters
@@ -515,41 +431,12 @@ Atlas
 issues an error similar to the following if you attempt to read or write to collections in these databases:
 command <cmd name> is not allowed in this Atlas tier
 (Unauthorized) not authorized on <db name> to execute command <cmd name>
-Database Logs
-Free clusters don&#x27;t allow you to download logs.
-Data Transfer Limits
-Free clusters limit the total data transferred into or out of the cluster in a rolling seven-day period. The rate limits vary by cluster tier as follows:
-Free clusters: 10 GB in and 10 GB out per period
-Atlas
-handles clusters that exceed the rate limit as follows:
-Atlas
-throttles the network speed of the cluster.
-Atlas
-triggers a one second cooldown period before resuming the cluster&#x27;s operations on a given connection. If the queue is greater than the operations per second limit, operations might wait for more than a second in the queue.
-If the amount of transferred data drops below the rate limit threshold,
-Atlas
-resumes processing of the queued data transfers on each connection before processing any new data transfers on that connection.
-Data Storage
-Free clusters limit the maximum total data storage space as follows:
-Free clusters: 0.5 GB
-Data storage space includes the number of bytes of all uncompressed BSON documents stored in all collections, plus the bytes stored in their associated indexes.
 JavaScript
 Free clusters don&#x27;t support server-side JavaScript. For example,
 $where
 and
 map-reduce
 are unsupported.
-Namespaces and Database Names
-Free cluster namespaces are limited to 95 bytes. Database names are limited to 38 bytes.
-Number of Free Clusters
-You can deploy at most
-one
-Free cluster per
-Atlas
-project. However if you have sales contracts with MongoDB, you might be able to deploy more Free clusters per project. To learn more, contact a MongoDB sales representative.
-Performance Advisor
-Free clusters don&#x27;t provide access to the
-Performance Advisor.
 Query Settings
 Free clusters don&#x27;t support the
 setQuerySettings
@@ -558,25 +445,146 @@ removeQuerySettings
 commands or the
 $querySettings
 aggregation pipeline stage.
-Query Utilization
-The percentage of time that a query is running over any five minute period must remain under 100% on Free clusters.
+Network, Security, and Access
+The following table lists network, security, and access restrictions for Free clusters:
+Topic
+Limit or Behavior
+Cloud Service Provider and Region
+You can deploy Free clusters only in a subset of regions on
+AWS
+,
+Google Cloud
+, and
+Azure
+. To learn more about supported cloud provider regions for Free clusters, see:
+Amazon Web Services (AWS)
+Google Cloud Platform (GCP)
+Microsoft Azure
+Private endpoints
+Free clusters don&#x27;t support
+private endpoints.
+Network Peering Connections
+You can&#x27;t configure
+network peering connections
+on Free clusters.
+Database Auditing
+You can&#x27;t configure
+database auditing
+on Free clusters.
+Encryption at Rest using your Key Management
+You can&#x27;t configure
+encryption at Rest using Customer Key Management
+on Free clusters.
+Access Tracking
+You can&#x27;t view the database access history for Free clusters.
+Minimum TLS Protocol Version
+You can&#x27;t
+set the minimum TLS protocol version
+for Free clusters.
+API
+Access
+While you can create a Free cluster using the
+Clusters
+API
+resource, you cannot modify a Free cluster using the
+Clusters
+API
+resource.
+You can create a Free cluster using the
+Clusters
+API
+resource. You can create one Free cluster per project. However if you have sales contracts with MongoDB, you might be able to deploy more Free clusters per project. To learn more, contact a MongoDB sales representative.
+Authentication
+Free clusters support the following authentication methods only:
+Password (SCRAM-SHA1)
+X.509 Certificates
+AWS IAM
+Custom Roles
+Changes to
+custom roles
+might take up to 30 seconds to deploy in Free clusters.
+Configuration and Tier Changes
+The following table lists tier-specific settings and deployment choices for Free clusters:
+Setting
+Limit or Behavior
+MongoDB Version and Storage Engine
+Atlas
+uses MongoDB 8.0 for Free clusters.
+MongoDB Version Upgrade
+You can&#x27;t upgrade the MongoDB version that Free clusters run.
+Atlas
+upgrades Free clusters to the newest MongoDB version after several patch versions become available for that version. To learn more, see
+MongoDB Versioning.
+Replica Set Tags
+Free clusters don&#x27;t have pre-defined
+replica set tags.
+Dedicated Nodes for Workload Isolation
+Atlas
+Free clusters don&#x27;t support configuring dedicated
+analytics
+nodes,
+search
+nodes, or other workload-isolation nodes. You can configure dedicated nodes only on
+M10+
+clusters.
+Sharded Clusters
+You can&#x27;t deploy a Free cluster as a Sharded Cluster.
+Replication Factor
+Replication Factor is set to
+3 Nodes
+and you can&#x27;t modify it for Free clusters.
+For general guidance on MongoDB version numbering, release types, and upgrade paths, see
+MongoDB Versions and Upgrade Paths.
+Availability and Operations
+The following table lists availability and operational limits for Free clusters:
+Topic
+Limit or Behavior
+Maintenance Windows
+Project-level
+maintenance window
+configuration doesn&#x27;t apply to Free clusters.
+Atlas
+manages maintenance windows for Free clusters automatically.
+Test Primary Failovers
+You can&#x27;t perform primary failover testing on Free clusters.
+Simulate Regional Outage
+You can&#x27;t perform regional outage testing on Free clusters.
+Atlas
+Alerts
+Free clusters have the following alert configuration limits:
+Can only trigger alerts configured with one of the following
+alert conditions:
+Connections
+Logical Size
+Network
+Opscounter
+Organizations with Free clusters are limited to 100 configured alerts per
+Atlas
+project and organization.
+Organizations with Free clusters are limited to 5 notifications per notification method on each alert configuration. For example, if you configure an alert to notify PagerDuty, you can only send to up to 5 PagerDuty accounts.
+Atlas
+Monitoring
+The
+Metrics
+view of a Free cluster displays only the following metrics:
+Connections
+Logical Size
+Network
+Opscounter
+To learn more, see
+Real Time Metrics.
+Cluster Persistence
+Atlas
+may deactivate idle Free clusters in accordance with the
+Terms of Service.
+Database Logs
+Free clusters don&#x27;t allow you to download logs.
+Performance Advisor
+Free clusters don&#x27;t provide access to the
+Performance Advisor.
 Real-Time Performance Panel
 Free clusters don&#x27;t provide access to the
 Real-Time Performance Panel.
-Sort in Memory
-Free clusters sort in memory limit is 32 MB.
-Throughput
-Free clusters limit the number of read and write operations per second. The rate limits vary by cluster tier as follows:
-Free clusters: 100 operations per second
-Atlas
-handles clusters that exceed the operations per second rate limit as follows:
-Atlas
-throttles the network speed of the cluster.
-Atlas
-triggers a one second cooldown period before resuming the cluster&#x27;s operations on a given connection. If the queue is greater than the operations per second limit, operations might wait for more than a second in the queue.
-If the number of operations per second drops below the rate limit threshold,
-Atlas
-resumes processing of the queued operations on each connection before processing any new operations on that connection.
 Automatic Pause of Idle Clusters
 Atlas
 automatically pauses Free clusters after 30 days of inactivity where there are zero connections to the cluster.
@@ -589,6 +597,13 @@ Atlas
 can&#x27;t restore to the current version. You should export a copy of your data if you don&#x27;t plan to use your Free cluster for an extended period of time. To learn more, see
 Restore Data From Paused Free Cluster.
 Driver Minimum Requirements
+The following table lists minimum requirements for drivers that use a
+JRE
+or
+JDK
+to connect to
+Atlas
+:
 Driver
 Description
 Drivers that use a
@@ -635,12 +650,18 @@ Next
 Unsupported Commands
 Rate this page
 On this page
-Configuration Limits
-Operational Limits
+Workload Capacity
+Data and Database Operations
+Network, Security, and Access
+Configuration and Tier Changes
+Availability and Operations
 Driver Minimum Requirements
 On this page
-Configuration Limits
-Operational Limits
+Workload Capacity
+Data and Database Operations
+Network, Security, and Access
+Configuration and Tier Changes
+Availability and Operations
 Driver Minimum Requirements
 Documentation
 Database
