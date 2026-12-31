@@ -164,6 +164,27 @@
       "notes": "GitHub Free plan; minutes are for private repos (public repos are free); Linux minutes count 1x."
     },
     {
+      "id": "zipline",
+      "name": "Zipline",
+      "category": "ci",
+      "free_tier": [
+        {
+          "metric": "vcpu_minutes",
+          "limit": 12000,
+          "unit": "vCPU-minutes/month"
+        },
+        {
+          "metric": "actions_cache",
+          "limit": 500,
+          "unit": "GiB"
+        }
+      ],
+      "source_url": "https://zipline.fast/pricing",
+      "js_rendered": false,
+      "verified": "2026-12-28",
+      "notes": "Linux x86-64 runners for GitHub Actions; a 2 vCPU runner uses 2 vCPU-minutes per minute; no credit card required."
+    },
+    {
       "id": "supabase",
       "name": "Supabase",
       "category": "database",
