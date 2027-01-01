@@ -1,4 +1,3 @@
-Grafana Pricing | Free, Pro, Enterprise | Grafana Labs
 NEW: Evaluate your agents. Run open-weight models.
 Explore AI models
 Downloads
@@ -903,3 +902,4 @@ Terms of Service
 Privacy Policy
 Trademark Policy
 Copyright 2026 © Grafana Labs
+Grafana Pricing | Free, Pro, Enterprise | Grafana Labs

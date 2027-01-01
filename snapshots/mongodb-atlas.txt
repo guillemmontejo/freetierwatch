@@ -427,8 +427,17 @@ databases.
 Read or write access to any collection in the
 admin
 database.
+When you run the
+listCollections
+command or the
+show collections
+shell command against the
+admin
+database,
 Atlas
-issues an error similar to the following if you attempt to read or write to collections in these databases:
+returns no collections. For other attempts to read or write collections in these databases,
+Atlas
+issues an error similar to the following:
 command <cmd name> is not allowed in this Atlas tier
 (Unauthorized) not authorized on <db name> to execute command <cmd name>
 JavaScript
@@ -828,7 +837,7 @@ Español
 한국어
 日本語
 简体中文
-© 2026 MongoDB, Inc.
+© 2027 MongoDB, Inc.
 About
 Careers
 Investor Relations
@@ -860,4 +869,4 @@ ACID Transactions
 MERN Stack
 Agent Memory
 MEAN Stack
-© 2026 MongoDB, Inc.
+© 2027 MongoDB, Inc.

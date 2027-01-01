@@ -470,7 +470,7 @@ Compare
 Heroku vs Render
 Vercel vs Render
 Collapse
-Minor Service Outage
+All Systems Operational
 © Render Inc. All rights reserved.
 plaintext
 Copy to clipboard

@@ -559,7 +559,7 @@ Bluesky
 Mastodon
 Twitter or X or whatever
 YouTube
-Copyright © 2026 Deno Land Inc.
+Copyright © 2027 Deno Land Inc.
 All rights reserved.
 |
 All systems operational
